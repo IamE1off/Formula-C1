@@ -739,7 +739,9 @@
       /* ============ DATA: edit here ============
 CARDS: lesson, en, uk (English meaning), ex (exactly one ___), ans (word in the gap), col (2-3 collocations),
        dict (word for Cambridge), say (optional: how to read it aloud), alt (optional: other accepted answers),
-       acc (optional: other accepted dictation answers)
+       acc (optional: other accepted dictation answers),
+       err (Errors exercise: p = 3-4 parts of a sentence with one mistake, i = index of the wrong part, fix = correct text, alt = other accepted, why),
+       sit (Situations: a short situation), rep (the correct reply containing the phrase)
 FORKS: lesson, word, ok (go with it), bad (does not), why
 SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
       /*DATA START*/
@@ -759,6 +761,19 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "associated risks",
           ],
           dict: "associated",
+          err: {
+            p: [
+              "Excessive drinking is strongly",
+              "associated to",
+              "a higher risk of",
+              "heart disease.",
+            ],
+            i: 1,
+            fix: "associated with",
+            why: "We say 'associated with', not 'associated to'.",
+          },
+          sit: "A doctor is explaining to a patient how his weekly habits affect his cardiovascular health.",
+          rep: "Well, heavy drinking is associated with a higher risk of heart disease, so I'd cut down to a couple of pints a week.",
         },
         {
           lesson: U1,
@@ -772,6 +787,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "back down from a claim",
           ],
           dict: "back down",
+          err: {
+            p: [
+              "Despite intense pressure from his manager,",
+              "Tom refused to backing down",
+              "and defended his original proposal.",
+            ],
+            i: 1,
+            fix: "Tom refused to back down",
+            why: "After 'refuse to' we use the base form of the verb.",
+          },
+          sit: "Your manager insists you drop your objection to the new night-shift rota, but you think you are right.",
+          rep: "I'm sorry, but I won't back down on the new rota; the night shifts are simply unsafe.",
         },
         {
           lesson: U1,
@@ -785,6 +812,19 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "a trend that catches on",
           ],
           dict: "catch on",
+          err: {
+            p: [
+              "Electric scooters have finally",
+              "catched on",
+              "in most European cities,",
+              "despite early criticism.",
+            ],
+            i: 1,
+            fix: "caught on",
+            why: "The past participle of 'catch' is 'caught', not 'catched'.",
+          },
+          sit: "You notice that a once-obscure racket sport is suddenly being played in every park in your town.",
+          rep: "Padel has really caught on round here; there are three new courts near my flat alone.",
         },
         {
           lesson: U1,
@@ -798,6 +838,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "come out with nonsense",
           ],
           dict: "come out with",
+          err: {
+            p: [
+              "My grandfather often comes out of",
+              "the strangest remarks",
+              "at family dinners, to everyone's embarrassment.",
+            ],
+            i: 0,
+            fix: "My grandfather often comes out with",
+            why: "The phrasal verb is 'come out with', not 'come out of'.",
+          },
+          sit: "You are chatting to a colleague about a friend who tends to blurt surprising remarks at dinner parties.",
+          rep: "Dan always comes out with something bizarre; last night it was a comment about my boss's wig.",
         },
         {
           lesson: U1,
@@ -812,6 +864,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
           ],
           dict: "devote",
           say: "devote yourself to",
+          err: {
+            p: [
+              "After her husband died, she devoted herself",
+              "to care",
+              "for her grandchildren full-time.",
+            ],
+            i: 1,
+            fix: "to caring",
+            why: "'Devote yourself to' is followed by a gerund, not an infinitive.",
+          },
+          sit: "You are describing a friend who gave up her career to look after her disabled son.",
+          rep: "My sister has devoted herself to her son's care since the accident, and she's given up her job completely.",
         },
         {
           lesson: U1,
@@ -826,6 +890,14 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
           ],
           dict: "fall for",
           say: "fall for nonsense",
+          err: {
+            p: ["I can't believe you", "fell on", "that obvious scam email."],
+            i: 1,
+            fix: "fell for",
+            why: "We say 'fall for' something, meaning to be tricked by it.",
+          },
+          sit: "You have just realised that the online prize you paid a fee to claim does not exist.",
+          rep: "I fell for that fake lottery email and paid a £50 'processing fee'. I feel so stupid.",
         },
         {
           lesson: U1,
@@ -839,6 +911,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "follow through on plans",
           ],
           dict: "follow through",
+          err: {
+            p: [
+              "The minister made bold promises,",
+              "but has failed to follow through of",
+              "them so far.",
+            ],
+            i: 1,
+            fix: "but has failed to follow through on",
+            why: "The phrasal verb takes 'on': 'follow through on' promises.",
+          },
+          sit: "A friend keeps offering to help you paint your flat but never turns up.",
+          rep: "You always say you'll help with the painting, but you never follow through on it; I'm doing it myself this Saturday.",
         },
         {
           lesson: U1,
@@ -853,6 +937,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
           ],
           dict: "move on",
           say: "move on with",
+          err: {
+            p: [
+              "Two years after the split,",
+              "it's high time he moved on",
+              "to his life.",
+            ],
+            i: 2,
+            fix: "with his life.",
+            why: "We say 'move on with your life', not 'move on to your life'.",
+          },
+          sit: "A friend still talks daily about an ex-girlfriend who left two years ago.",
+          rep: "You need to move on with your life; it's been two years and she isn't coming back.",
         },
         {
           lesson: U1,
@@ -867,6 +963,14 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
           ],
           dict: "pay back",
           say: "pay someone back for",
+          err: {
+            p: ["One day I'll pay him back", "of what he did", "to my sister."],
+            i: 1,
+            fix: "for what he did",
+            why: "We 'pay someone back for' something they did.",
+          },
+          sit: "Someone spread lies that got your sister sacked, and you are furious about it.",
+          rep: "One day I'll pay him back for getting my sister sacked, I swear.",
         },
         {
           lesson: U1,
@@ -881,6 +985,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
           ],
           dict: "put forward",
           say: "put yourself forward for",
+          err: {
+            p: [
+              "Since nobody else was willing, she",
+              "put herself forward to",
+              "the role of treasurer.",
+            ],
+            i: 1,
+            fix: "put herself forward for",
+            why: "We 'put yourself forward for' a position.",
+          },
+          sit: "The local tennis club needs a new treasurer and nobody has volunteered yet.",
+          rep: "Since nobody else wants the job, I'll put myself forward for treasurer at the next club meeting.",
         },
         {
           lesson: U1,
@@ -894,6 +1010,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "put forward an argument",
           ],
           dict: "put forward",
+          err: {
+            p: [
+              "At the conference, a radical new theory",
+              "was putted forward",
+              "by a young researcher.",
+            ],
+            i: 1,
+            fix: "was put forward",
+            why: "The past participle of 'put' is 'put', not 'putted'.",
+          },
+          sit: "At a town council meeting you want to suggest building a skate park on an empty lot.",
+          rep: "I'd like to put forward a proposal to build a skate park on the empty lot by the library.",
         },
         {
           lesson: U1,
@@ -907,6 +1035,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "read up on the law",
           ],
           dict: "read up",
+          err: {
+            p: [
+              "Before visiting Japan, I'd advise you",
+              "to read up of",
+              "the local etiquette.",
+            ],
+            i: 1,
+            fix: "to read up on",
+            why: "The phrasal verb is 'read up on' a subject.",
+          },
+          sit: "A friend flies to Japan next week and asks how to prepare for the culture.",
+          rep: "I'd read up on bowing and tipping etiquette before you go; it'll save you some awkward moments in Tokyo.",
         },
         {
           lesson: U1,
@@ -920,6 +1060,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "spring up everywhere",
           ],
           dict: "spring up",
+          err: {
+            p: [
+              "Since the factory opened, dozens of",
+              "small businesses have sprang up",
+              "around the village.",
+            ],
+            i: 1,
+            fix: "small businesses have sprung up",
+            why: "The present perfect needs the past participle 'sprung', not 'sprang'.",
+          },
+          sit: "You return to a quiet seaside town after ten years and see lots of new shops along the front.",
+          rep: "Wow, so many cafés have sprung up along the seafront since I was last here in 2014.",
         },
         {
           lesson: U1,
@@ -930,6 +1082,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
           col: ["be taken in by", "not be taken in by", "take in a stray"],
           dict: "take in",
           say: "take someone in",
+          err: {
+            p: [
+              "Many elderly people are",
+              "taken in from",
+              "fake charity callers.",
+            ],
+            i: 1,
+            fix: "taken in by",
+            why: "The passive is 'be taken in by' someone.",
+          },
+          sit: "Your neighbour gave a lot of money to a 'charity' caller who turned out to be a fraudster.",
+          rep: "Mrs Evans was totally taken in by the fake charity caller and handed over her card details.",
         },
         {
           lesson: U1,
@@ -944,6 +1108,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
           ],
           dict: "throw yourself into",
           say: "throw yourself into",
+          err: {
+            p: [
+              "After the break-up, she threw herself",
+              "in her studies",
+              "and graduated with honours.",
+            ],
+            i: 1,
+            fix: "into her studies",
+            why: "We say 'throw yourself into' something, not 'in'.",
+          },
+          sit: "A new acquaintance asks how you coped after losing your job last year.",
+          rep: "After my redundancy, I threw myself into learning Spanish, which kept me busy.",
         },
         {
           lesson: U1,
@@ -953,6 +1129,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
           ans: "bravado",
           col: ["false bravado", "a show of bravado", "an act of bravado"],
           dict: "bravado",
+          err: {
+            p: [
+              "His loud talk was just",
+              "a bravado to hide",
+              "how nervous he really was.",
+            ],
+            i: 1,
+            fix: "bravado to hide",
+            why: "'Bravado' is uncountable, so it takes no article.",
+          },
+          sit: "Your brother boasts that he will ride the biggest rollercoaster, but his hands are shaking in the queue.",
+          rep: "All that talk about not being scared is just bravado; I saw his hands shaking in the queue.",
         },
         {
           lesson: U1,
@@ -962,6 +1150,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
           ans: "camouflage",
           col: ["in camouflage", "camouflage clothing", "a natural camouflage"],
           dict: "camouflage",
+          err: {
+            p: [
+              "The leopard's spotted coat gives it",
+              "a perfect camouflage",
+              "in the dappled forest light.",
+            ],
+            i: 1,
+            fix: "perfect camouflage",
+            why: "'Camouflage' is uncountable and cannot take 'a'.",
+          },
+          sit: "At a wildlife park you cannot spot a lizard sitting on a tree trunk right in front of you.",
+          rep: "That lizard's colouring is such good camouflage that I walked right past it twice.",
         },
         {
           lesson: U1,
@@ -975,6 +1175,19 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "a fingerprint on",
           ],
           dict: "fingerprint",
+          err: {
+            p: [
+              "The burglar was caught because he",
+              "had left fingerprint",
+              "on the window.",
+            ],
+            i: 1,
+            fix: "had left a fingerprint",
+            alt: ["had left fingerprints"],
+            why: "A singular countable noun needs an article (or use the plural).",
+          },
+          sit: "You are a forensic officer explaining how you linked a suspect to a break-in at a jeweller's.",
+          rep: "We matched the suspect because he left a fingerprint on the broken glass at the back door.",
         },
         {
           lesson: U1,
@@ -984,6 +1197,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
           ans: "leap",
           col: ["a leap forward", "a giant leap", "a leap in prices"],
           dict: "leap",
+          err: {
+            p: [
+              "Penicillin represented a giant leap",
+              "on medicine,",
+              "saving millions of lives.",
+            ],
+            i: 1,
+            fix: "in medicine,",
+            why: "We say 'a leap in' a field of progress.",
+          },
+          sit: "You are discussing a breakthrough that dramatically improved electric-car battery life.",
+          rep: "That new solid-state battery is a huge leap for electric cars; it charges in ten minutes.",
         },
         {
           lesson: U1,
@@ -997,6 +1222,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "an outlet for emotions",
           ],
           dict: "outlet",
+          err: {
+            p: [
+              "Boxing gave the troubled teenager",
+              "a healthy outlet of",
+              "his anger.",
+            ],
+            i: 1,
+            fix: "a healthy outlet for",
+            why: "We say 'an outlet for' feelings or energy.",
+          },
+          sit: "A teacher explains why she encourages a restless pupil to join the school drama club.",
+          rep: "Drama club is a great outlet for his energy; he's been so much calmer since he joined.",
         },
         {
           lesson: U1,
@@ -1010,6 +1247,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "a practical joker",
           ],
           dict: "practical joke",
+          err: {
+            p: [
+              "My brother loves playing",
+              "a practice joke",
+              "on us at family gatherings.",
+            ],
+            i: 1,
+            fix: "a practical joke",
+            why: "The collocation is 'practical joke', using the adjective 'practical'.",
+          },
+          sit: "You arrive at work to find your desk wrapped completely in kitchen foil and your colleagues giggling.",
+          rep: "Very funny! Wrapping my whole desk in foil was a classic practical joke, but I'll get you back.",
         },
         {
           lesson: U1,
@@ -1023,6 +1272,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "apes and other primates",
           ],
           dict: "primate",
+          err: {
+            p: [
+              "Monkeys, apes and humans are",
+              "all classified as primate,",
+              "meaning they share a common ancestor.",
+            ],
+            i: 1,
+            fix: "all classified as primates,",
+            why: "The subject is plural, so the noun must be plural: 'primates'.",
+          },
+          sit: "In a biology class the teacher asks what group humans, apes and monkeys all belong to.",
+          rep: "Humans, apes and monkeys all belong to the group called primates, as we share a common ancestor.",
         },
         {
           lesson: U1,
@@ -1032,6 +1293,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
           ans: "ridge",
           col: ["a mountain ridge", "along the ridge", "a narrow ridge"],
           dict: "ridge",
+          err: {
+            p: [
+              "After the storm, we carefully crossed",
+              "a narrow ridges",
+              "to reach the other valley.",
+            ],
+            i: 1,
+            fix: "a narrow ridge",
+            why: "After 'a' the noun must be singular.",
+          },
+          sit: "A mountain guide describes the final stretch of the hike, with steep drops on both sides.",
+          rep: "The last stretch is a narrow ridge with a drop either side, so keep your eyes on the path and stay behind me.",
         },
         {
           lesson: U1,
@@ -1045,6 +1318,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "a news segment",
           ],
           dict: "segment",
+          err: {
+            p: [
+              "Advertisers target a specific",
+              "segment from",
+              "the population, such as teenagers.",
+            ],
+            i: 1,
+            fix: "segment of",
+            why: "We say 'a segment of' the population.",
+          },
+          sit: "In a marketing meeting you are deciding who the new energy drink is aimed at.",
+          rep: "We should target the 18-to-25 segment of the market, because they buy most of our energy drinks.",
         },
         {
           lesson: U1,
@@ -1054,6 +1339,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
           ans: "stigma",
           col: ["remove the stigma", "a social stigma", "the stigma of"],
           dict: "stigma",
+          err: {
+            p: [
+              "Many people avoid therapy because of the stigma",
+              "attached on",
+              "mental health problems.",
+            ],
+            i: 1,
+            fix: "attached to",
+            why: "We say 'a stigma attached to' something.",
+          },
+          sit: "A charity worker explains why many families in her area hide that they rely on free meals.",
+          rep: "There's still such a stigma around food banks that many families in our area won't use them.",
         },
         {
           lesson: U1,
@@ -1068,6 +1365,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
           ],
           dict: "take on",
           say: "someone's take on something",
+          err: {
+            p: [
+              "I'd be interested to hear your",
+              "take of",
+              "the new immigration law.",
+            ],
+            i: 1,
+            fix: "take on",
+            why: "We say 'your take on' something.",
+          },
+          sit: "In a meeting you ask a colleague for her view of a new remote-working policy.",
+          rep: "What's your take on the new hybrid-working policy? I can't decide whether it'll help or hurt us.",
         },
         {
           lesson: U1,
@@ -1081,6 +1390,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "a little apprehensive",
           ],
           dict: "apprehensive",
+          err: {
+            p: [
+              "She felt rather apprehensively",
+              "about the long flight",
+              "after hearing so much about turbulence.",
+            ],
+            i: 0,
+            fix: "She felt rather apprehensive",
+            why: "After 'felt' we use an adjective, not an adverb.",
+          },
+          sit: "It is the night before your first day as a teacher and your stomach is in knots.",
+          rep: "I'm a bit apprehensive about tomorrow; I've never taught a class of thirty teenagers before.",
         },
         {
           lesson: U1,
@@ -1090,6 +1411,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
           ans: "credible",
           col: ["a credible witness", "a credible threat", "a credible source"],
           dict: "credible",
+          err: {
+            p: [
+              "The jury found the witness",
+              "hardly credibility,",
+              "given his many contradictions.",
+            ],
+            i: 1,
+            fix: "hardly credible,",
+            why: "We need the adjective 'credible', not the noun 'credibility'.",
+          },
+          sit: "A juror explains why a witness's story fell apart under questioning.",
+          rep: "His story wasn't credible at all; he claimed to be in Leeds, but the CCTV showed him in Bristol.",
         },
         {
           lesson: U1,
@@ -1099,6 +1432,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
           ans: "daunting",
           col: ["a daunting task", "a daunting prospect", "look daunting"],
           dict: "daunting",
+          err: {
+            p: [
+              "Moving to a new country alone can be",
+              "a daunted prospect,",
+              "but it's very rewarding.",
+            ],
+            i: 1,
+            fix: "a daunting prospect,",
+            why: "We use '-ing' for the thing causing the feeling: 'daunting'.",
+          },
+          sit: "A friend asks how you feel about emigrating to Japan, where you know nobody and speak little of the language.",
+          rep: "Starting a new job in a country where I don't speak the language is daunting, to be honest.",
         },
         {
           lesson: U1,
@@ -1112,6 +1457,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "empowering women",
           ],
           dict: "empowering",
+          err: {
+            p: [
+              "For many women, learning to drive",
+              "is a very empowered",
+              "experience.",
+            ],
+            i: 1,
+            fix: "is a very empowering",
+            why: "We use '-ing' for the thing that causes the feeling: 'empowering'.",
+          },
+          sit: "You are telling a friend about a short course that made you feel you could protect yourself.",
+          rep: "The self-defence course was really empowering; I walk home alone at night without feeling nervous now.",
         },
         {
           lesson: U1,
@@ -1121,6 +1478,19 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
           ans: "makeshift",
           col: ["a makeshift shelter", "a makeshift bed", "makeshift repairs"],
           dict: "makeshift",
+          err: {
+            p: [
+              "The refugees slept in",
+              "a makeshift tents",
+              "made from plastic sheets.",
+            ],
+            i: 1,
+            fix: "makeshift tents",
+            alt: ["a makeshift tent"],
+            why: "The article 'a' cannot go with a plural noun.",
+          },
+          sit: "A storm has cut off your cabin and you have had to improvise somewhere to sleep from odds and ends.",
+          rep: "I threw together a makeshift bed from old coats and a door, so we're fine until the road reopens.",
         },
         {
           lesson: U1,
@@ -1130,6 +1500,19 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
           ans: "sceptical",
           col: ["remain sceptical", "deeply sceptical", "sceptical about"],
           dict: "sceptical",
+          err: {
+            p: [
+              "Many economists remain deeply",
+              "sceptical for",
+              "the government's growth forecasts.",
+            ],
+            i: 1,
+            fix: "sceptical about",
+            alt: ["sceptical of"],
+            why: "We say 'sceptical about' or 'sceptical of', not 'for'.",
+          },
+          sit: "A friend shows you an advert for a pill that promises to melt away fat without any exercise.",
+          rep: "I'm sceptical about those miracle pills; if they worked, doctors would prescribe them.",
         },
         {
           lesson: U1,
@@ -1143,6 +1526,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "unscrupulous behaviour",
           ],
           dict: "unscrupulous",
+          err: {
+            p: [
+              "The scheme was run by",
+              "unscrupulously businessmen",
+              "who cheated thousands of pensioners.",
+            ],
+            i: 1,
+            fix: "unscrupulous businessmen",
+            why: "An adjective, not an adverb, modifies a noun.",
+          },
+          sit: "A roofing firm charged your mother for repairs that were never carried out.",
+          rep: "Those roofers were completely unscrupulous; they charged my mum £3,000 for repairs they never did.",
         },
         {
           lesson: U1,
@@ -1156,6 +1551,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "totally incapable of",
           ],
           dict: "incapable",
+          err: {
+            p: [
+              "He seems completely incapable",
+              "to admit that",
+              "he could ever be wrong.",
+            ],
+            i: 1,
+            fix: "of admitting that",
+            why: "'Incapable of' is followed by a gerund.",
+          },
+          sit: "Your colleague never apologises, even though his mistake lost the team an important client.",
+          rep: "Mark is incapable of saying sorry; even after losing us the Hendry account, he blamed the printer.",
         },
         {
           lesson: U1,
@@ -1169,6 +1576,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "regardless of whether",
           ],
           dict: "regardless",
+          err: {
+            p: [
+              "The scholarship is open to all students,",
+              "regardless their age",
+              "or background.",
+            ],
+            i: 1,
+            fix: "regardless of their age",
+            why: "The phrase is 'regardless of', and 'of' cannot be dropped.",
+          },
+          sit: "You are explaining that a local choir accepts anyone who wants to join.",
+          rep: "Everyone's welcome to join the choir, regardless of experience; we've had complete beginners in their seventies.",
         },
         {
           lesson: U1,
@@ -1178,6 +1597,19 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
           ans: "suited",
           col: ["well suited to", "ideally suited to", "perfectly suited to"],
           dict: "suited",
+          err: {
+            p: [
+              "This dry Mediterranean climate is ideally",
+              "suited with",
+              "growing olives and grapes.",
+            ],
+            i: 1,
+            fix: "suited to",
+            alt: ["suited for"],
+            why: "We say 'suited to' (or 'suited for'), not 'suited with'.",
+          },
+          sit: "You are explaining why a quiet, patient friend would thrive working in a records office.",
+          rep: "Honestly, Priya's patient, quiet temperament is perfectly suited to archive work; she'd love cataloguing old letters.",
         },
         {
           lesson: U1,
@@ -1191,6 +1623,19 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "boost your confidence",
           ],
           dict: "determination",
+          err: {
+            p: [
+              "Setting small goals can really",
+              "rise your determination",
+              "to finish a marathon.",
+            ],
+            i: 1,
+            fix: "boost your determination",
+            alt: ["strengthen your determination"],
+            why: "'Rise' is intransitive; here we need a transitive verb like 'boost'.",
+          },
+          sit: "A friend is wavering over marathon training, and you recommend tracking little milestones.",
+          rep: "Ticking off each five-kilometre run on the wall chart really boosts my determination to reach the marathon.",
         },
         {
           lesson: U1,
@@ -1200,6 +1645,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
           ans: "dismiss",
           col: ["dismiss a claim", "dismiss the idea", "dismiss as nonsense"],
           dict: "dismiss",
+          err: {
+            p: [
+              "The committee",
+              "dismissed off the theory",
+              "as pure speculation.",
+            ],
+            i: 1,
+            fix: "dismissed the theory",
+            why: "'Dismiss' is a transitive verb and takes no particle 'off'.",
+          },
+          sit: "Your supervisor has waved away the hypothesis in your dissertation without reading your evidence.",
+          rep: "I think it's unfair to dismiss my theory without even looking at the survey data I collected.",
         },
         {
           lesson: U1,
@@ -1214,6 +1671,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
           ],
           dict: "exceed",
           say: "exceed your expectations",
+          err: {
+            p: [
+              "Ticket sales have far",
+              "exceeded of our",
+              "expectations this year.",
+            ],
+            i: 1,
+            fix: "exceeded our",
+            why: "'Exceed' is transitive and takes no preposition.",
+          },
+          sit: "You have opened a café and the first month's takings are well above your forecast.",
+          rep: "Our first month's takings have exceeded our expectations; we sold out of cakes by noon every Saturday.",
         },
         {
           lesson: U1,
@@ -1227,6 +1696,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "play a joke on a friend",
           ],
           dict: "play a joke",
+          err: {
+            p: [
+              "The twins love to",
+              "make a joke on",
+              "their parents at breakfast.",
+            ],
+            i: 1,
+            fix: "play a joke on",
+            why: "The collocation is 'play a joke on' someone.",
+          },
+          sit: "You have secretly put a rubber spider in your dad's slippers.",
+          rep: "I'm going to play a joke on Dad by putting a rubber spider in his slippers.",
         },
         {
           lesson: U1,
@@ -1236,6 +1717,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
           ans: "pose",
           col: ["pose a threat", "pose a risk", "pose a question"],
           dict: "pose",
+          err: {
+            p: [
+              "Invasive species can",
+              "pose a threat for",
+              "native wildlife.",
+            ],
+            i: 1,
+            fix: "pose a threat to",
+            why: "We say 'a threat to' something.",
+          },
+          sit: "A conservation scientist explains why a new squirrel species worries her.",
+          rep: "Grey squirrels pose a threat to our red squirrels because they carry a deadly virus.",
         },
         {
           lesson: U1,
@@ -1249,6 +1742,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "realise your potential",
           ],
           dict: "realise",
+          err: {
+            p: [
+              "After twenty years of saving, he finally",
+              "realising his ambition",
+              "of sailing around the world.",
+            ],
+            i: 1,
+            fix: "realised his ambition",
+            why: "The sentence needs the past simple 'realised'.",
+          },
+          sit: "You are telling a new friend about a dream you chased for decades, at sixty.",
+          rep: "At sixty, I finally realised my ambition of sailing around Cape Horn.",
         },
         {
           lesson: U1,
@@ -1262,6 +1767,19 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "release pent-up emotion",
           ],
           dict: "release",
+          err: {
+            p: [
+              "Laughter is a good way",
+              "of release tension",
+              "in awkward situations.",
+            ],
+            i: 1,
+            fix: "to release tension",
+            alt: ["of releasing tension"],
+            why: "After 'a way' we use 'to + infinitive' (or 'of + gerund').",
+          },
+          sit: "Before a difficult exam, you told a silly joke to the nervous class.",
+          rep: "I told a silly joke before the exam to release tension; the whole class stopped looking so nervous.",
         },
         {
           lesson: U1,
@@ -1275,6 +1793,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "a seasoned campaigner",
           ],
           dict: "seasoned",
+          err: {
+            p: [
+              "As a",
+              "season traveller,",
+              "she knows how to avoid airport queues.",
+            ],
+            i: 1,
+            fix: "seasoned traveller,",
+            why: "The collocation uses the participle adjective 'seasoned'.",
+          },
+          sit: "A newcomer asks how you pack for long trips abroad.",
+          rep: "As a seasoned traveller, I never check in luggage; a single cabin bag has got me through Peru and Vietnam.",
         },
         {
           lesson: U1,
@@ -1288,6 +1818,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "feel like a step too far",
           ],
           dict: "a step too far",
+          err: {
+            p: [
+              "Her comments about his family were",
+              "a too far step",
+              "and he walked out.",
+            ],
+            i: 1,
+            fix: "a step too far",
+            why: "The fixed phrase is 'a step too far', with 'too far' after the noun.",
+          },
+          sit: "A colleague joked about your mother's serious illness, after you had put up with teasing about your haircut.",
+          rep: "Teasing me about my haircut was fine, but joking about my mum's illness was a step too far.",
         },
         {
           lesson: U1,
@@ -1301,6 +1843,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "on the whole",
           ],
           dict: "all things considered",
+          err: {
+            p: [
+              "All things considering,",
+              "the team performed",
+              "remarkably well in the final.",
+            ],
+            i: 0,
+            fix: "All things considered,",
+            why: "The fixed phrase uses the past participle: 'all things considered'.",
+          },
+          sit: "A friend asks whether your holiday was good, given the rain and the delayed flight.",
+          rep: "All things considered, it was a great holiday, even with the delayed flight and the rain.",
         },
         {
           lesson: U1,
@@ -1314,6 +1868,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "stay at the forefront",
           ],
           dict: "forefront",
+          err: {
+            p: [
+              "The city has always been",
+              "at forefront of",
+              "environmental policy.",
+            ],
+            i: 1,
+            fix: "at the forefront of",
+            why: "The phrase needs the article: 'at the forefront of'.",
+          },
+          sit: "You are praising a university laboratory that pioneered a new kind of artificial intelligence.",
+          rep: "Our lab is at the forefront of battery research; we published the first solid-state prototype last spring.",
         },
         {
           lesson: U1,
@@ -1327,6 +1893,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "I'm inclined to think",
           ],
           dict: "inclined",
+          err: {
+            p: [
+              "Given the evidence, I'm",
+              "inclined thinking",
+              "that he's innocent.",
+            ],
+            i: 1,
+            fix: "inclined to think",
+            why: "'Be inclined' is followed by 'to + infinitive'.",
+          },
+          sit: "Someone asks whether you believe the rumours that the CEO is about to resign.",
+          rep: "I'm inclined to think he'll resign; he hasn't been seen at the office for two weeks.",
         },
         {
           lesson: U1,
@@ -1340,6 +1918,19 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "capture the public's imagination",
           ],
           dict: "capture",
+          err: {
+            p: [
+              "The charity's viral video",
+              "took the public's attention",
+              "within a few hours.",
+            ],
+            i: 1,
+            fix: "captured the public's attention",
+            alt: ["caught the public's attention"],
+            why: "The collocation is 'capture (or catch) the public's attention', not 'take'.",
+          },
+          sit: "You are describing a documentary about a fishing village that everyone at work keeps discussing.",
+          rep: "That documentary about the fishing village has really captured the public's attention; my whole office talked about it.",
         },
         {
           lesson: U1,
@@ -1354,6 +1945,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
           ],
           dict: "come to blows",
           say: "come to blows about",
+          err: {
+            p: [
+              "The two neighbours nearly",
+              "came to a blow",
+              "over the height of the hedge.",
+            ],
+            i: 1,
+            fix: "came to blows",
+            why: "The idiom is plural: 'come to blows'.",
+          },
+          sit: "After the football, you and a friend nearly had a fist fight in the pub over a refereeing decision.",
+          rep: "We nearly came to blows about the referee's decision, but the landlord separated us.",
         },
         {
           lesson: U1,
@@ -1367,6 +1970,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "have cold feet",
           ],
           dict: "cold feet",
+          err: {
+            p: [
+              "He wanted to quit his job, but",
+              "he got a cold feet",
+              "at the last minute.",
+            ],
+            i: 1,
+            fix: "he got cold feet",
+            why: "The idiom is 'get cold feet', with no article.",
+          },
+          sit: "You meant to ask your boss for a pay rise but lost your nerve outside her office.",
+          rep: "I was going to ask for a pay rise, but I got cold feet outside the manager's door and walked away.",
         },
         {
           lesson: U1,
@@ -1380,6 +1995,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "stuck for something to say",
           ],
           dict: "stuck",
+          err: {
+            p: [
+              "Suddenly asked to give a toast, I got stuck",
+              "on words",
+              "and just smiled awkwardly.",
+            ],
+            i: 1,
+            fix: "for words",
+            why: "The idiom is 'stuck for words'.",
+          },
+          sit: "At a wedding, you were called up for an unplanned speech and froze.",
+          rep: "I got stuck for words when they called me up for a toast; I just raised my glass and thanked everyone.",
         },
         {
           lesson: U1,
@@ -1393,6 +2020,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "get stung by a bee",
           ],
           dict: "stung",
+          err: {
+            p: [
+              "Tourists often get stung",
+              "from hidden fees",
+              "when hiring a car.",
+            ],
+            i: 1,
+            fix: "by hidden fees",
+            why: "The passive agent is introduced with 'by': 'get stung by'.",
+          },
+          sit: "You hire a car at the airport and the final bill is double what the website said.",
+          rep: "I got stung by the airport insurance charge; the final bill was double the online quote.",
         },
         {
           lesson: U1,
@@ -1406,6 +2045,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "in retrospect, it was a mistake",
           ],
           dict: "in retrospect",
+          err: {
+            p: [
+              "In retrospection,",
+              "I should have taken",
+              "the job in Leeds.",
+            ],
+            i: 0,
+            fix: "In retrospect,",
+            why: "The idiom is 'in retrospect', not 'in retrospection'.",
+          },
+          sit: "You regret turning down a job offer after seeing how well a friend has done in the same role.",
+          rep: "In retrospect, I should have taken the Leeds job; Jess has been promoted twice since.",
         },
         {
           lesson: U1,
@@ -1419,6 +2070,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "in the same breath as",
           ],
           dict: "in the same breath",
+          err: {
+            p: [
+              "She said she loved the city and",
+              "complained about it",
+              "at the same breath.",
+            ],
+            i: 2,
+            fix: "in the same breath.",
+            why: "The idiom is 'in the same breath'.",
+          },
+          sit: "A colleague calls a new hire a genius and then, a moment later, calls him lazy.",
+          rep: "You can't call him a genius and lazy in the same breath; pick one.",
         },
         {
           lesson: U1,
@@ -1432,6 +2095,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "let alone finish",
           ],
           dict: "let alone",
+          err: {
+            p: [
+              "I can barely afford rent,",
+              "let along buy",
+              "a house in London.",
+            ],
+            i: 1,
+            fix: "let alone buy",
+            why: "The phrase is 'let alone', not 'let along'.",
+          },
+          sit: "A friend suggests you buy a flat, but you are already struggling to pay for a room.",
+          rep: "I can barely afford my rent, let alone a deposit on a flat in Manchester.",
         },
         {
           lesson: U1,
@@ -1445,6 +2120,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "push yourself out of your comfort zone",
           ],
           dict: "comfort zone",
+          err: {
+            p: [
+              "Trying rock climbing took her",
+              "out from her comfort zone,",
+              "but she loved it.",
+            ],
+            i: 1,
+            fix: "out of her comfort zone,",
+            why: "The idiom is 'out of your comfort zone'.",
+          },
+          sit: "You have just stepped on stage for your first improvisation class and feel awkward.",
+          rep: "Honestly, standing on stage doing improv for the first time puts me well out of my comfort zone.",
         },
         {
           lesson: U1,
@@ -1458,6 +2145,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "play on someone's ignorance",
           ],
           dict: "play on",
+          err: {
+            p: [
+              "Some salesmen",
+              "play at elderly people's",
+              "ignorance of technology.",
+            ],
+            i: 1,
+            fix: "play on elderly people's",
+            why: "We say 'play on' someone's ignorance or fears.",
+          },
+          sit: "You are warning your grandmother about phone callers who pretend to be from her bank.",
+          rep: "These callers play on your ignorance of online banking, Gran, so never give them your PIN.",
         },
         {
           lesson: U1,
@@ -1471,6 +2170,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "a name that rolls off the tongue",
           ],
           dict: "roll off the tongue",
+          err: {
+            p: [
+              "It's a lovely name, but it doesn't",
+              "roll of the tongue",
+              "easily.",
+            ],
+            i: 1,
+            fix: "roll off the tongue",
+            why: "The idiom is 'roll off the tongue'.",
+          },
+          sit: "You are choosing a name for a new bakery, and the long fancy option is hard to say.",
+          rep: "'Wilhelmina's Patisserie' doesn't exactly roll off the tongue; how about 'Billie's Bakes'?",
         },
         {
           lesson: U1,
@@ -1484,6 +2195,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "while I'm at it",
           ],
           dict: "on the subject",
+          err: {
+            p: [
+              "While I'm in the subject,",
+              "can I ask whether",
+              "you've finished the report?",
+            ],
+            i: 0,
+            fix: "While I'm on the subject,",
+            why: "The idiom is 'on the subject'.",
+          },
+          sit: "You are chatting about the office Christmas party and want to raise a related question about the venue.",
+          rep: "While I'm on the subject of the Christmas party, has anyone booked the venue in Leeds yet?",
         },
         {
           lesson: U2,
@@ -1493,6 +2216,14 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
           ans: "backup",
           col: ["make a backup", "a backup copy", "call for backup"],
           dict: "backup",
+          err: {
+            p: ["Before the update,", "make a backup", "from all your files."],
+            i: 2,
+            fix: "of all your files.",
+            why: "We say 'a backup of' something, not 'a backup from'.",
+          },
+          sit: "A colleague is about to install new software on a laptop that holds all her client documents.",
+          rep: "Before you install that update, I'd keep a backup of your client folders on an external drive.",
         },
         {
           lesson: U2,
@@ -1506,6 +2237,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "a scientific breakthrough",
           ],
           dict: "breakthrough",
+          err: {
+            p: [
+              "Researchers have announced",
+              "a major breakthrough",
+              "on the treatment of rare cancers.",
+            ],
+            i: 2,
+            fix: "in the treatment of rare cancers.",
+            why: "We say 'a breakthrough in' a field or treatment.",
+          },
+          sit: "A scientist has just told the press that a long-running trial finally found a drug that works.",
+          rep: "After eleven years of dead ends, we've finally had a breakthrough with the new drug.",
         },
         {
           lesson: U2,
@@ -1515,6 +2258,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
           ans: "input",
           col: ["valuable input", "input from staff", "your input on"],
           dict: "input",
+          err: {
+            p: [
+              "Her input",
+              "were extremely valuable",
+              "when we redesigned the website.",
+            ],
+            i: 1,
+            fix: "was extremely valuable",
+            why: "'Input' is a singular uncountable noun, so it takes 'was'.",
+          },
+          sit: "A manager is thanking a designer who suggested changes to the team's draft brochure.",
+          rep: "Thanks for your input on the brochure layout; your comments about the fonts really helped.",
         },
         {
           lesson: U2,
@@ -1528,6 +2283,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "contain an outbreak",
           ],
           dict: "outbreak",
+          err: {
+            p: [
+              "Health officials have reported",
+              "an outbreak from cholera",
+              "in the northern region.",
+            ],
+            i: 1,
+            fix: "an outbreak of cholera",
+            why: "We say 'an outbreak of' a disease.",
+          },
+          sit: "A doctor on the radio is explaining why several villages near the river are being quarantined.",
+          rep: "We're dealing with an outbreak of cholera in three villages along the river.",
         },
         {
           lesson: U2,
@@ -1541,6 +2308,14 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "the outcome of the meeting",
           ],
           dict: "outcome",
+          err: {
+            p: ["Nobody can say yet", "what will be outcome", "of the talks."],
+            i: 1,
+            fix: "what will be the outcome",
+            why: "'Outcome' is a singular countable noun and needs the definite article here.",
+          },
+          sit: "Two union leaders have been locked in pay negotiations all week, and a journalist asks how it will end.",
+          rep: "I honestly can't predict the outcome of the pay talks; it could go either way.",
         },
         {
           lesson: U2,
@@ -1554,6 +2329,15 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "at the outset of the project",
           ],
           dict: "outset",
+          err: {
+            p: ["I made it clear", "from outset", "that I opposed the plan."],
+            i: 1,
+            fix: "from the outset",
+            alt: ["at the outset"],
+            why: "The fixed phrase is 'from the outset', with the article.",
+          },
+          sit: "You are chairing a meeting and want to remind everyone that you voiced your objections right at the start of the project.",
+          rep: "I said from the outset that the budget was too tight, and nobody listened.",
         },
         {
           lesson: U2,
@@ -1563,6 +2347,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
           ans: "pushover",
           col: ["be a pushover", "no pushover", "not a pushover"],
           dict: "pushover",
+          err: {
+            p: [
+              "The new manager is",
+              "far too much of pushover,",
+              "so staff ignore his rules.",
+            ],
+            i: 1,
+            fix: "far too much of a pushover,",
+            why: "After 'too much of' a singular noun needs the article 'a'.",
+          },
+          sit: "A friend says her sister will never refuse her nephew sweets, however loudly he begs.",
+          rep: "My sister's a total pushover with her kids; they only have to ask twice.",
         },
         {
           lesson: U2,
@@ -1572,6 +2368,19 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
           ans: "setback",
           col: ["suffer a setback", "a major setback", "a temporary setback"],
           dict: "setback",
+          err: {
+            p: [
+              "The charity",
+              "made a serious setback",
+              "when its main donor withdrew.",
+            ],
+            i: 1,
+            fix: "suffered a serious setback",
+            alt: ["experienced a serious setback"],
+            why: "We say 'suffer a setback', not 'make a setback'.",
+          },
+          sit: "A fundraiser explains to volunteers why the building appeal has fallen months behind schedule after a big donor pulled out.",
+          rep: "Losing our biggest donor was a major setback, but we're still going to finish the roof.",
         },
         {
           lesson: U2,
@@ -1585,6 +2394,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "a follow-up question",
           ],
           dict: "follow-up",
+          err: {
+            p: [
+              "The doctor booked",
+              "a following-up appointment",
+              "to check my progress.",
+            ],
+            i: 1,
+            fix: "a follow-up appointment",
+            why: "The compound is 'follow-up', not 'following-up'.",
+          },
+          sit: "After a minor operation, the receptionist offers you another visit in a fortnight to see how you are healing.",
+          rep: "Could I book a follow-up appointment for the second week of March, please?",
         },
         {
           lesson: U2,
@@ -1594,6 +2415,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
           ans: "spin-off",
           col: ["a spin-off series", "a TV spin-off", "a spin-off product"],
           dict: "spin-off",
+          err: {
+            p: [
+              "The sitcom's popularity led",
+              "to two spin-off",
+              "within three years.",
+            ],
+            i: 1,
+            fix: "to two spin-offs",
+            why: "After 'two' the noun must be plural: 'spin-offs'.",
+          },
+          sit: "You are chatting about a hit crime drama and mention a new series that focuses on one of its minor characters.",
+          rep: "They're making a spin-off about the sidekick from that crime show, with a different cast.",
         },
         {
           lesson: U2,
@@ -1608,6 +2441,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
           ],
           dict: "blown away",
           say: "blown away by",
+          err: {
+            p: [
+              "We were all",
+              "completely blown away",
+              "from her performance.",
+            ],
+            i: 2,
+            fix: "by her performance.",
+            why: "We say 'blown away by' something.",
+          },
+          sit: "After a school concert, a parent tells the teacher how astonished she was by a shy girl's solo.",
+          rep: "I was absolutely blown away by Mia's solo; I had no idea she could sing like that.",
         },
         {
           lesson: U2,
@@ -1621,6 +2466,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "sound far-fetched",
           ],
           dict: "far-fetched",
+          err: {
+            p: [
+              "His excuse sounded so",
+              "far-fetching",
+              "that nobody believed him.",
+            ],
+            i: 1,
+            fix: "far-fetched",
+            why: "The adjective is 'far-fetched', formed with the past participle.",
+          },
+          sit: "A colleague claims his report was late because a flock of geese blocked his car, and you don't buy it.",
+          rep: "Honestly, that story about the geese sounds a bit far-fetched to me.",
         },
         {
           lesson: U2,
@@ -1634,6 +2491,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "a jaw-dropping performance",
           ],
           dict: "jaw-dropping",
+          err: {
+            p: [
+              "The sheer scale",
+              "of the new stadium",
+              "is absolutely jaw-dropped.",
+            ],
+            i: 2,
+            fix: "is absolutely jaw-dropping.",
+            why: "The adjective is 'jaw-dropping', with -ing, because it describes the effect on you.",
+          },
+          sit: "You have just walked out of a vast cathedral and are describing the enormous painted ceiling to a friend.",
+          rep: "The ceiling inside was jaw-dropping; I stood there staring for a full ten minutes.",
         },
         {
           lesson: U2,
@@ -1647,6 +2516,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "absolutely mind-blowing",
           ],
           dict: "mind-blowing",
+          err: {
+            p: [
+              "Seeing the Northern Lights was",
+              "mind-blowing experience",
+              "for all of us.",
+            ],
+            i: 1,
+            fix: "a mind-blowing experience",
+            why: "A singular countable noun needs the article: 'a mind-blowing experience'.",
+          },
+          sit: "Back from a trip to Iceland, you try to explain what seeing the green lights dancing in the sky was like.",
+          rep: "Watching the aurora over the frozen lake was mind-blowing; none of the photos do it justice.",
         },
         {
           lesson: U2,
@@ -1660,6 +2541,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "a slow-moving river",
           ],
           dict: "slow-moving",
+          err: {
+            p: [
+              "We spent an hour stuck",
+              "in a slow-moved",
+              "queue at passport control.",
+            ],
+            i: 1,
+            fix: "in a slow-moving",
+            why: "The compound adjective is 'slow-moving', not 'slow-moved'.",
+          },
+          sit: "You arrive late for dinner after being held up by a crawling line of cars at the airport.",
+          rep: "Sorry I'm late; the slow-moving traffic around the airport added an hour to my journey.",
         },
         {
           lesson: U2,
@@ -1673,6 +2566,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "spine-tingling music",
           ],
           dict: "spine-tingling",
+          err: {
+            p: [
+              "It was such",
+              "spine-tingling performance",
+              "that the audience gasped.",
+            ],
+            i: 1,
+            fix: "a spine-tingling performance",
+            why: "After 'such' a singular countable noun needs 'a'.",
+          },
+          sit: "A friend asks how the midnight ghost-story reading at the old castle went.",
+          rep: "The ghost story in the dark crypt was spine-tingling; I even felt cold at the end.",
         },
         {
           lesson: U2,
@@ -1686,6 +2591,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "a tear-jerking scene",
           ],
           dict: "tear-jerker",
+          err: {
+            p: [
+              "I warn you, it's",
+              "a tears-jerking story",
+              "about a lost dog.",
+            ],
+            i: 1,
+            fix: "a tear-jerking story",
+            why: "Compound adjectives stay singular: 'tear-jerking', not 'tears-jerking'.",
+          },
+          sit: "You recommend a film about a veteran and his old horse, and warn a friend to pack tissues.",
+          rep: "That film about the old horse is such a tear-jerking story that I cried twice.",
         },
         {
           lesson: U2,
@@ -1699,6 +2616,19 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "come second to",
           ],
           dict: "come second",
+          err: {
+            p: [
+              "Despite training for years,",
+              "she came the second",
+              "in the national final.",
+            ],
+            i: 1,
+            fix: "she came second",
+            alt: ["she came in second"],
+            why: "We say 'come second', without an article.",
+          },
+          sit: "A coach is consoling a swimmer who missed the gold medal by a fraction of a second.",
+          rep: "I was beaten by a few hundredths of a second, so I came second again.",
         },
         {
           lesson: U2,
@@ -1712,6 +2642,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "come up with the goods",
           ],
           dict: "come up with",
+          err: {
+            p: [
+              "Everyone doubted him, but",
+              "on the night he",
+              "came up to the goods.",
+            ],
+            i: 2,
+            fix: "came up with the goods.",
+            why: "The idiom is 'come up with the goods'.",
+          },
+          sit: "The sceptical crowd had written off the young goalkeeper, but he saved three penalties in the final.",
+          rep: "Nobody thought I'd cope in goal, but I came up with the goods when it mattered.",
         },
         {
           lesson: U2,
@@ -1721,6 +2663,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
           ans: "perks",
           col: ["a perk of the job", "job perks", "one of the perks"],
           dict: "perk",
+          err: {
+            p: [
+              "One of the biggest",
+              "perk of working here",
+              "is the free gym membership.",
+            ],
+            i: 1,
+            fix: "perks of working here",
+            why: "After 'one of the' we need a plural noun: 'perks'.",
+          },
+          sit: "A new employee asks you what extras come with the job beyond the salary, such as free lunches.",
+          rep: "The best perk is the free gym membership, and we also get a day off for our birthdays.",
         },
         {
           lesson: U2,
@@ -1734,6 +2688,19 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "present a real challenge",
           ],
           dict: "present",
+          err: {
+            p: [
+              "The new regulations",
+              "present challenge for",
+              "small businesses.",
+            ],
+            i: 1,
+            fix: "present a challenge for",
+            alt: ["present challenges for"],
+            why: "A singular countable noun needs an article: 'present a challenge'.",
+          },
+          sit: "You are explaining to your boss that the narrow, winding mountain road makes delivering by lorry hard.",
+          rep: "That mountain road will present a challenge for our larger lorries in winter.",
         },
         {
           lesson: U2,
@@ -1747,6 +2714,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "be proved wrong",
           ],
           dict: "prove",
+          err: {
+            p: [
+              "She worked tirelessly and",
+              "proved her critics wrongly",
+              "in the final.",
+            ],
+            i: 1,
+            fix: "proved her critics wrong",
+            why: "After 'prove someone' we use the adjective 'wrong', not the adverb.",
+          },
+          sit: "A teacher told a student she would never pass the maths exam, and now she has the top grade.",
+          rep: "I wanted to prove my old maths teacher wrong, and now I've got an A.",
         },
         {
           lesson: U2,
@@ -1760,6 +2739,19 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "relish the thought of",
           ],
           dict: "relish",
+          err: {
+            p: [
+              "He clearly",
+              "relished the opportunity",
+              "working with such talented people.",
+            ],
+            i: 2,
+            fix: "to work with such talented people.",
+            alt: ["of working with such talented people."],
+            why: "After 'opportunity' we use 'to' + infinitive or 'of' + -ing.",
+          },
+          sit: "A young engineer has just been offered a place on an international team building a bridge.",
+          rep: "I'm going to relish the opportunity to learn from the engineers who designed the Millau viaduct.",
         },
         {
           lesson: U2,
@@ -1769,6 +2761,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
           ans: "runner-up",
           col: ["the runner-up", "a runner-up prize", "finish as runner-up"],
           dict: "runner-up",
+          err: {
+            p: [
+              "There were two",
+              "runner-ups in the contest,",
+              "each receiving a small prize.",
+            ],
+            i: 1,
+            fix: "runners-up in the contest,",
+            why: "The plural of 'runner-up' is 'runners-up'.",
+          },
+          sit: "At a baking competition, the host asks the two people who finished just behind the winner to step forward for their prizes.",
+          rep: "I'm thrilled to be the runner-up; losing to Hannah's lemon tart is no disgrace.",
         },
         {
           lesson: U2,
@@ -1778,6 +2782,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
           ans: "scrutiny",
           col: ["under scrutiny", "close scrutiny", "public scrutiny"],
           dict: "scrutiny",
+          err: {
+            p: [
+              "The minister's expenses",
+              "came on close scrutiny",
+              "after the leaked emails.",
+            ],
+            i: 1,
+            fix: "came under close scrutiny",
+            why: "We say 'come under scrutiny'.",
+          },
+          sit: "A journalist explains why a politician's spending is now being checked line by line by reporters and auditors.",
+          rep: "Since the leak, our department's spending has come under intense scrutiny.",
         },
         {
           lesson: U2,
@@ -1787,6 +2803,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
           ans: "discomfort",
           col: ["cause discomfort", "physical discomfort", "feel discomfort"],
           dict: "discomfort",
+          err: {
+            p: [
+              "After the operation,",
+              "the patient reported",
+              "many discomfort in his knee.",
+            ],
+            i: 2,
+            fix: "much discomfort in his knee.",
+            why: "'Discomfort' is uncountable, so we use 'much', not 'many'.",
+          },
+          sit: "A nurse asks how your leg feels the day after surgery, and you want to say it is a bit sore.",
+          rep: "I'm feeling some discomfort in my knee when I bend it, but nothing unbearable.",
         },
         {
           lesson: U2,
@@ -1800,6 +2828,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "completely illogical",
           ],
           dict: "illogical",
+          err: {
+            p: [
+              "It seems completely",
+              "unlogical to blame",
+              "her for the delay.",
+            ],
+            i: 1,
+            fix: "illogical to blame",
+            why: "The opposite of 'logical' is 'illogical', not 'unlogical'.",
+          },
+          sit: "You are arguing with a colleague who wants to fire a worker for a problem caused by a faulty machine.",
+          rep: "It's illogical to punish Sam for the delay when the printer broke down.",
         },
         {
           lesson: U2,
@@ -1813,6 +2853,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "a sheer inability",
           ],
           dict: "inability",
+          err: {
+            p: [
+              "His inability",
+              "of making decisions",
+              "frustrated the whole team.",
+            ],
+            i: 1,
+            fix: "to make decisions",
+            why: "'Inability' is followed by 'to' + infinitive.",
+          },
+          sit: "A team leader is describing a manager who never commits to a plan, leaving the staff waiting for weeks.",
+          rep: "His inability to commit to a schedule is driving us all mad.",
         },
         {
           lesson: U2,
@@ -1822,6 +2874,14 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
           ans: "insane",
           col: ["an insane idea", "insane prices", "drive someone insane"],
           dict: "insane",
+          err: {
+            p: ["He paid", "a insane amount of money", "for that tiny flat."],
+            i: 1,
+            fix: "an insane amount of money",
+            why: "We use 'an' before a vowel sound: 'an insane amount'.",
+          },
+          sit: "You are astonished by how high rents are in the city centre and complain to a friend who has just moved there.",
+          rep: "Rents in the centre are insane; they want 1,800 pounds for a studio.",
         },
         {
           lesson: U2,
@@ -1835,6 +2895,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "seem insignificant",
           ],
           dict: "insignificant",
+          err: {
+            p: [
+              "The difference in",
+              "cost is so insignificance",
+              "that it hardly matters.",
+            ],
+            i: 1,
+            fix: "cost is so insignificant",
+            why: "After 'so' we need the adjective 'insignificant', not the noun.",
+          },
+          sit: "Two phone plans differ by only twenty pence a month, and a friend can't decide which to pick.",
+          rep: "The gap between the two plans is insignificant, so just pick the one with the better coverage.",
         },
         {
           lesson: U2,
@@ -1848,6 +2920,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "interaction between",
           ],
           dict: "interaction",
+          err: {
+            p: [
+              "Regular interaction",
+              "to people of different ages",
+              "improves children's confidence.",
+            ],
+            i: 1,
+            fix: "with people of different ages",
+            why: "We say 'interaction with' people.",
+          },
+          sit: "A primary school head explains why she wants pupils to spend time with residents of the nursing home next door.",
+          rep: "Regular interaction with the elderly residents has made our pupils much more confident.",
         },
         {
           lesson: U2,
@@ -1861,6 +2945,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "highly misleading",
           ],
           dict: "misleading",
+          err: {
+            p: [
+              "The headline was",
+              "deeply mislead",
+              "and caused a lot of confusion.",
+            ],
+            i: 1,
+            fix: "deeply misleading",
+            why: "The adjective is 'misleading', not 'mislead'.",
+          },
+          sit: "You complain to a newspaper editor because a headline suggested a local bakery had closed when it was only refurbishing.",
+          rep: "Your headline was misleading; the bakery is only closed for a week of repairs.",
         },
         {
           lesson: U2,
@@ -1870,6 +2966,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
           ans: "misplaced",
           col: ["misplace your keys", "misplace a document", "misplaced trust"],
           dict: "misplace",
+          err: {
+            p: [
+              "I can't find my wallet;",
+              "I must have misplace it",
+              "somewhere in the office.",
+            ],
+            i: 1,
+            fix: "I must have misplaced it",
+            why: "After 'must have' we use the past participle: 'misplaced'.",
+          },
+          sit: "You are turning out your coat pockets at the front desk, because your travel card has disappeared since morning.",
+          rep: "I must have misplaced my travel card between the gym and the office.",
         },
         {
           lesson: U2,
@@ -1883,6 +2991,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "urge someone to reconsider",
           ],
           dict: "reconsider",
+          err: {
+            p: [
+              "I urge you",
+              "to reconsider to resign",
+              "before you hand in your notice.",
+            ],
+            i: 1,
+            fix: "to reconsider resigning",
+            why: "'Reconsider' is followed by an -ing form, not an infinitive.",
+          },
+          sit: "A senior partner is quietly asking a talented lawyer, who has just announced she is leaving, to stay.",
+          rep: "Please reconsider; we'd give you a four-day week if you stayed.",
         },
         {
           lesson: U2,
@@ -1896,6 +3016,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "a reorganisation of staff",
           ],
           dict: "reorganisation",
+          err: {
+            p: [
+              "The new director announced",
+              "a major reorganisation on",
+              "the marketing department.",
+            ],
+            i: 1,
+            fix: "a major reorganisation of",
+            why: "We say 'a reorganisation of' something.",
+          },
+          sit: "A manager tells staff that, from next month, the teams will be merged and some roles will change.",
+          rep: "We're planning a complete reorganisation of the support teams starting in January.",
         },
         {
           lesson: U2,
@@ -1909,6 +3041,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "grossly underestimate",
           ],
           dict: "underestimate",
+          err: {
+            p: [
+              "Don't",
+              "underestimate about how long",
+              "the renovation will take.",
+            ],
+            i: 1,
+            fix: "underestimate how long",
+            why: "'Underestimate' takes a direct object or clause with no preposition.",
+          },
+          sit: "A builder warns a first-time house buyer who thinks the kitchen can be redone in a weekend.",
+          rep: "Don't underestimate how long the plumbing will take; I'd allow at least a month.",
         },
         {
           lesson: U2,
@@ -1922,6 +3066,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "this is undoubtedly",
           ],
           dict: "undoubtedly",
+          err: {
+            p: [
+              "She is",
+              "undoubtful one of",
+              "the finest pianists of her generation.",
+            ],
+            i: 1,
+            fix: "undoubtedly one of",
+            why: "The adverb is 'undoubtedly', not 'undoubtful'.",
+          },
+          sit: "You are introducing a famous concert pianist to an audience at a small music festival.",
+          rep: "Tonight's soloist is undoubtedly the finest pianist this town has ever produced.",
         },
         {
           lesson: U2,
@@ -1935,6 +3091,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "appreciative of the help",
           ],
           dict: "appreciative",
+          err: {
+            p: [
+              "We are extremely",
+              "appreciative for",
+              "everything you have done for our family.",
+            ],
+            i: 1,
+            fix: "appreciative of",
+            why: "We say 'appreciative of' something.",
+          },
+          sit: "Neighbours cooked meals and looked after your children while you were in hospital, and you want to thank them.",
+          rep: "We're so appreciative of the meals you brought round while Dad was in hospital.",
         },
         {
           lesson: U2,
@@ -1948,6 +3116,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "be attributed to a lack of",
           ],
           dict: "attribute",
+          err: {
+            p: [
+              "The sudden rise in",
+              "sales can be attribute",
+              "to the new advertising campaign.",
+            ],
+            i: 1,
+            fix: "sales can be attributed",
+            why: "The passive needs the past participle: 'be attributed'.",
+          },
+          sit: "A marketing director is crediting the summer television adverts for the jump in online orders.",
+          rep: "I think the jump in orders can be attributed to the summer television campaign.",
         },
         {
           lesson: U2,
@@ -1957,6 +3137,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
           ans: "down",
           col: ["it's down to you", "down to luck", "down to a lack of"],
           dict: "be down to",
+          err: {
+            p: [
+              "The poor results were",
+              "down at poor management,",
+              "not bad luck.",
+            ],
+            i: 1,
+            fix: "down to poor management,",
+            why: "The phrase is 'be down to', meaning 'be caused by'.",
+          },
+          sit: "After a disastrous quarter, you tell the board that the real cause was weak leadership, not the weather.",
+          rep: "The drop in profits is down to poor stock control, not the economy.",
         },
         {
           lesson: U2,
@@ -1966,6 +3158,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
           ans: "prone",
           col: ["prone to flooding", "prone to mistakes", "accident-prone"],
           dict: "prone",
+          err: {
+            p: [
+              "This region is",
+              "prone of earthquakes,",
+              "so buildings must be reinforced.",
+            ],
+            i: 1,
+            fix: "prone to earthquakes,",
+            why: "We say 'prone to' something.",
+          },
+          sit: "An engineer explains why new houses in a coastal town must have deep foundations.",
+          rep: "The whole coastline is prone to earthquakes, so the foundations have to be reinforced.",
         },
         {
           lesson: U2,
@@ -1979,6 +3183,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "fall back into silence",
           ],
           dict: "fall back",
+          err: {
+            p: [
+              "After the holiday, he",
+              "fell back to his",
+              "old habit of staying up late.",
+            ],
+            i: 1,
+            fix: "fell back into his",
+            why: "The phrasal verb is 'fall back into' a habit.",
+          },
+          sit: "A friend gave up late-night gaming for a month but is now up until 3 a.m. again.",
+          rep: "I swore I'd stop, but I've fallen back into my old habit of gaming until dawn.",
         },
         {
           lesson: U2,
@@ -1992,6 +3208,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "forge ahead with the project",
           ],
           dict: "forge ahead",
+          err: {
+            p: [
+              "Despite the protests, the council",
+              "forged ahead for",
+              "the plan to close the library.",
+            ],
+            i: 1,
+            fix: "forged ahead with",
+            why: "We say 'forge ahead with' a plan.",
+          },
+          sit: "You are describing a town council that ignored thousands of signatures and began building a new car park.",
+          rep: "The council ignored the petition and forged ahead with the car park anyway.",
         },
         {
           lesson: U2,
@@ -2005,6 +3233,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "lose track of",
           ],
           dict: "keep track of",
+          err: {
+            p: [
+              "I use a spreadsheet to",
+              "keep tracks of",
+              "all my monthly expenses.",
+            ],
+            i: 1,
+            fix: "keep track of",
+            why: "The collocation is 'keep track of', with singular 'track'.",
+          },
+          sit: "A freelancer explains how she copes with dozens of invoices going out to different clients every month.",
+          rep: "I use a simple spreadsheet to keep track of which clients still owe me money.",
         },
         {
           lesson: U2,
@@ -2014,6 +3254,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
           ans: "open",
           col: ["open up to a friend", "open up about", "slowly open up to"],
           dict: "open up",
+          err: {
+            p: [
+              "He gradually",
+              "opened up at",
+              "his therapist about his childhood.",
+            ],
+            i: 1,
+            fix: "opened up to",
+            why: "We say 'open up to' someone.",
+          },
+          sit: "A shy teenager has finally begun sharing his worries with his grandmother after months of silence.",
+          rep: "It took me months, but I've finally opened up to Gran about how lonely school was.",
         },
         {
           lesson: U2,
@@ -2027,6 +3279,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "wheelchair accessible",
           ],
           dict: "accessible",
+          err: {
+            p: [
+              "The website must be",
+              "made accessibility",
+              "to users with visual impairments.",
+            ],
+            i: 1,
+            fix: "made accessible",
+            why: "After 'be made' we need the adjective 'accessible'.",
+          },
+          sit: "You are advising a council that is redesigning its online forms so blind residents can use them.",
+          rep: "The council's forms need to be fully accessible to screen readers by next spring.",
         },
         {
           lesson: U2,
@@ -2040,6 +3304,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "engrossed in conversation",
           ],
           dict: "engrossed",
+          err: {
+            p: [
+              "He was so",
+              "engrossed at his",
+              "novel that he forgot to eat.",
+            ],
+            i: 1,
+            fix: "engrossed in his",
+            why: "We say 'engrossed in' something.",
+          },
+          sit: "You tell a friend why you didn't hear the doorbell or notice the dinner burning in the oven.",
+          rep: "I was so engrossed in that thriller that I didn't hear the doorbell.",
         },
         {
           lesson: U2,
@@ -2053,6 +3329,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "an enigmatic message",
           ],
           dict: "enigmatic",
+          err: {
+            p: [
+              "She gave him",
+              "a enigmatic smile",
+              "and left without explanation.",
+            ],
+            i: 1,
+            fix: "an enigmatic smile",
+            why: "We use 'an' before a vowel sound: 'an enigmatic smile'.",
+          },
+          sit: "A guest at the gallery describes the strange, unreadable expression on a stranger's face before she walked out.",
+          rep: "The painter had an enigmatic way of answering questions without ever revealing anything.",
         },
         {
           lesson: U2,
@@ -2062,6 +3350,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
           ans: "lengthy",
           col: ["a lengthy process", "a lengthy delay", "a lengthy report"],
           dict: "lengthy",
+          err: {
+            p: [
+              "After a",
+              "length discussion,",
+              "the board approved the merger.",
+            ],
+            i: 1,
+            fix: "lengthy discussion,",
+            why: "The adjective is 'lengthy', not 'length'.",
+          },
+          sit: "You are explaining to your family why the meeting ran till nearly midnight and you missed dinner.",
+          rep: "The planning meeting was so lengthy that they had to order pizza at ten.",
         },
         {
           lesson: U2,
@@ -2075,6 +3375,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "a reckless decision",
           ],
           dict: "reckless",
+          err: {
+            p: [
+              "It was extremely reckless",
+              "from him to",
+              "ignore the safety warnings.",
+            ],
+            i: 1,
+            fix: "of him to",
+            why: "We say 'reckless of someone to do' something.",
+          },
+          sit: "You are telling a friend that a climber set off up the mountain in a storm despite warning signs.",
+          rep: "It was reckless of Tom to climb in that blizzard without a guide.",
         },
         {
           lesson: U2,
@@ -2088,6 +3400,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "a relentless pursuit",
           ],
           dict: "relentless",
+          err: {
+            p: [
+              "The workers faced",
+              "relentlessly pressure",
+              "to meet impossible deadlines.",
+            ],
+            i: 1,
+            fix: "relentless pressure",
+            why: "A noun needs the adjective 'relentless', not the adverb.",
+          },
+          sit: "A nurse describes the non-stop demands on her ward through the whole winter without a single quiet week.",
+          rep: "The pressure on our ward this winter has been relentless; we haven't had a quiet shift since November.",
         },
         {
           lesson: U2,
@@ -2101,6 +3425,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "sensory perception",
           ],
           dict: "sensory",
+          err: {
+            p: [
+              "Cooking is a",
+              "sense experience",
+              "that involves smell and touch.",
+            ],
+            i: 1,
+            fix: "sensory experience",
+            why: "The adjective meaning 'connected with the senses' is 'sensory'.",
+          },
+          sit: "A nursery teacher explains why her class spends time squeezing clay and smelling herbs.",
+          rep: "We use herbs and clay so the toddlers get a proper sensory experience.",
         },
         {
           lesson: U2,
@@ -2114,6 +3450,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "shortlisted for the job",
           ],
           dict: "shortlist",
+          err: {
+            p: [
+              "She was",
+              "shortlisted to the Booker",
+              "Prize for her debut novel.",
+            ],
+            i: 1,
+            fix: "shortlisted for the Booker",
+            why: "We say 'shortlisted for' a prize.",
+          },
+          sit: "A publisher tells her author the exciting news that her first novel is among the last six candidates for a major award.",
+          rep: "I can't believe my debut novel has been shortlisted for the Booker Prize.",
         },
         {
           lesson: U2,
@@ -2123,6 +3471,19 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
           ans: "sound",
           col: ["sound advice", "a sound judgement", "financially sound"],
           dict: "sound",
+          err: {
+            p: [
+              "My accountant gave me",
+              "a sound advice",
+              "about investing in property.",
+            ],
+            i: 1,
+            fix: "some sound advice",
+            alt: ["sound advice"],
+            why: "'Advice' is uncountable, so we cannot say 'a sound advice'.",
+          },
+          sit: "You are thanking an older cousin who steered you away from a risky investment and towards a savings plan.",
+          rep: "That was sound advice about the savings account, and I'm glad I took it.",
         },
         {
           lesson: U2,
@@ -2136,6 +3497,19 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "a conflict of interests",
           ],
           dict: "best interests",
+          err: {
+            p: [
+              "I truly believe it is",
+              "on your best interests",
+              "to accept the offer.",
+            ],
+            i: 1,
+            fix: "in your best interests",
+            alt: ["in your best interest"],
+            why: "The idiom is 'in your best interests'.",
+          },
+          sit: "A solicitor is gently telling a client that settling out of court will protect her from a costly trial.",
+          rep: "I honestly think settling is in your best interests, given the cost of a trial.",
         },
         {
           lesson: U2,
@@ -2149,6 +3523,14 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "in two minds whether to",
           ],
           dict: "in two minds",
+          err: {
+            p: ["I'm still", "on two minds", "about whether to move abroad."],
+            i: 1,
+            fix: "in two minds",
+            why: "The idiom is 'in two minds'.",
+          },
+          sit: "You have a job offer in Lisbon but also love your life and friends at home, and a friend asks if you will go.",
+          rep: "I'm in two minds about Lisbon; the salary's great but I'd miss my friends.",
         },
         {
           lesson: U2,
@@ -2162,6 +3544,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "at a standstill",
           ],
           dict: "standstill",
+          err: {
+            p: [
+              "Traffic on the motorway",
+              "came to standstill",
+              "after a lorry overturned.",
+            ],
+            i: 1,
+            fix: "came to a standstill",
+            why: "The phrase needs the article: 'come to a standstill'.",
+          },
+          sit: "You are phoning a client to say why you won't make the meeting after a crash blocked all lanes on the road.",
+          rep: "Everything on the M6 has come to a standstill, so I'll be at least an hour late.",
         },
         {
           lesson: U2,
@@ -2176,6 +3570,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
           ],
           dict: "full well",
           say: "know full well that",
+          err: {
+            p: [
+              "Don't pretend; you",
+              "know fully well",
+              "that the deadline was today.",
+            ],
+            i: 1,
+            fix: "know full well",
+            why: "The idiom is 'know full well', not 'know fully well'.",
+          },
+          sit: "A colleague claims he never saw the email about today's deadline, but you saw him open it yesterday.",
+          rep: "Come on, you know full well the report was due at noon.",
         },
         {
           lesson: U2,
@@ -2189,6 +3595,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "raise a company's profile",
           ],
           dict: "profile",
+          err: {
+            p: [
+              "The documentary helped",
+              "rise the profile",
+              "of the small charity.",
+            ],
+            i: 1,
+            fix: "raise the profile",
+            why: "The verb is 'raise', not 'rise', because it takes an object.",
+          },
+          sit: "A press officer explains why she wants a small local choir to appear on a national morning television show.",
+          rep: "A slot on breakfast television would raise the choir's profile across the whole country.",
         },
         {
           lesson: U2,
@@ -2203,6 +3621,14 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
           ],
           dict: "take for granted",
           say: "take someone or something for granted",
+          err: {
+            p: ["Many people take", "their good health", "for grant."],
+            i: 2,
+            fix: "for granted.",
+            why: "The idiom is 'take something for granted'.",
+          },
+          sit: "After a long illness, you tell a friend that you now appreciate simple things like walking to the shops.",
+          rep: "I used to take my health for granted until I spent a month in hospital.",
         },
         {
           lesson: U2,
@@ -2212,6 +3638,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
           ans: "read",
           col: ["take it as read", "take as read that", "be taken as read"],
           dict: "take as read",
+          err: {
+            p: [
+              "I'll take",
+              "as read it",
+              "that you've all done the homework.",
+            ],
+            i: 1,
+            fix: "it as read",
+            why: "The correct order is 'take it as read (that)'.",
+          },
+          sit: "A lecturer begins a seminar without recapping the chapter, assuming everyone has already studied it.",
+          rep: "I'll take it as read that you've all finished chapter four, so let's start with the case study.",
         },
         {
           lesson: U2,
@@ -2225,6 +3663,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "cut straight to the point",
           ],
           dict: "cut to the chase",
+          err: {
+            p: [
+              "We're short of time, so",
+              "let me cut straight",
+              "in the chase.",
+            ],
+            i: 2,
+            fix: "to the chase.",
+            why: "The idiom is 'cut to the chase'.",
+          },
+          sit: "In a brief phone call with a busy client, you skip the small talk and state your offer immediately.",
+          rep: "I know you're busy, Ms Patel, so I'll cut straight to the chase: we can halve your costs.",
         },
         {
           lesson: U2,
@@ -2234,6 +3684,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
           ans: "foil",
           col: ["foil a plot", "foil an escape", "foil a robbery"],
           dict: "foil",
+          err: {
+            p: [
+              "Security guards successfully",
+              "foiled an attempt",
+              "of robbing the shop.",
+            ],
+            i: 2,
+            fix: "to rob the shop.",
+            why: "'Attempt' is followed by 'to' + infinitive.",
+          },
+          sit: "A newsreader reports that officers stopped masked men from breaking into a jeweller's on Saturday night.",
+          rep: "Our officers foiled an attempt to break into the jeweller's on Saturday night.",
         },
         {
           lesson: U2,
@@ -2243,6 +3705,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
           ans: "produced",
           col: ["make from scratch", "start from scratch", "bake from scratch"],
           dict: "from scratch",
+          err: {
+            p: [
+              "He produced the",
+              "entire album",
+              "from the scratch in his bedroom.",
+            ],
+            i: 2,
+            fix: "from scratch in his bedroom.",
+            why: "The idiom is 'from scratch', with no article.",
+          },
+          sit: "You are impressed that a friend built his whole podcast, including the jingle, without any ready-made templates.",
+          rep: "I produced the entire podcast from scratch, even the theme tune, in my spare room.",
         },
         {
           lesson: U2,
@@ -2257,6 +3731,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
           ],
           dict: "take seriously",
           say: "take something or someone seriously",
+          err: {
+            p: [
+              "The authorities should",
+              "take these threats serious",
+              "and investigate them immediately.",
+            ],
+            i: 1,
+            fix: "take these threats seriously",
+            why: "We need the adverb 'seriously' to modify the verb 'take'.",
+          },
+          sit: "Your neighbour keeps getting anonymous threatening letters, and the police have so far shrugged it off.",
+          rep: "The police must take these letters seriously before something actually happens to her.",
         },
         {
           lesson: U2,
@@ -2270,6 +3756,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "work on it together",
           ],
           dict: "two heads are better than one",
+          err: {
+            p: [
+              "Let's work on it together;",
+              "two heads are",
+              "better as one.",
+            ],
+            i: 2,
+            fix: "better than one.",
+            why: "The proverb is 'two heads are better than one'.",
+          },
+          sit: "You offer to sit down with a colleague who has been stuck on a coding bug alone for an hour.",
+          rep: "Let me look at the code with you; two heads are better than one.",
         },
         {
           lesson: U3,
@@ -2283,6 +3781,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "a change came about",
           ],
           dict: "come about",
+          err: {
+            p: [
+              "How exactly",
+              "did the delay",
+              "came about without anyone noticing?",
+            ],
+            i: 2,
+            fix: "come about without anyone noticing?",
+            why: "After 'did' we use the base form: 'did ... come about'.",
+          },
+          sit: "You are looking at a huge building project that is two years late and nobody can explain the reason. You ask a colleague about its origins.",
+          rep: "I'd really like to know how this whole delay on the Harbour Road project came about.",
         },
         {
           lesson: U3,
@@ -2296,6 +3806,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "slowly come round to",
           ],
           dict: "come round to",
+          err: {
+            p: [
+              "After weeks of resistance,",
+              "my father finally came round",
+              "at the idea of moving abroad.",
+            ],
+            i: 2,
+            fix: "to the idea of moving abroad.",
+            why: "We say 'come round to' an idea, not 'come round at'.",
+          },
+          sit: "Your stubborn dad hated the idea of you studying overseas, but after a month of talking he has agreed. You tell your sister.",
+          rep: "Dad has finally come round to the idea of me studying in Lisbon, after weeks of arguing.",
         },
         {
           lesson: U3,
@@ -2309,6 +3831,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "do away with the need for",
           ],
           dict: "do away with",
+          err: {
+            p: [
+              "The council plans",
+              "to do away",
+              "of the old parking charges altogether.",
+            ],
+            i: 2,
+            fix: "with the old parking charges altogether.",
+            why: "The phrasal verb is 'do away with', not 'do away of'.",
+          },
+          sit: "A town council wants to abolish the fees drivers pay in the high street. A neighbour asks you what the council has announced.",
+          rep: "They're going to do away with the parking charges in the high street from January.",
         },
         {
           lesson: U3,
@@ -2323,6 +3857,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
           ],
           dict: "get out of",
           say: "get somebody out of",
+          err: {
+            p: [
+              "I'll do anything",
+              "to get myself",
+              "out the dinner with her parents.",
+            ],
+            i: 2,
+            fix: "out of the dinner with her parents.",
+            why: "The phrase needs 'of': 'get out of' something.",
+          },
+          sit: "Your partner has invited you to a tedious dinner with their parents on Friday, and you want to avoid it. You think aloud about excuses.",
+          rep: "I'll invent any excuse to get out of that dinner with your parents on Friday.",
         },
         {
           lesson: U3,
@@ -2332,6 +3878,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
           ans: "go",
           col: ["go into detail", "go into the matter", "go into more depth"],
           dict: "go into",
+          err: {
+            p: [
+              "I'd rather not",
+              "go into about",
+              "the details over the phone.",
+            ],
+            i: 1,
+            fix: "go into",
+            why: "'Go into' takes a direct object, so no 'about' is needed.",
+          },
+          sit: "A client asks why your last project failed. The story is long and complicated, and you would prefer to explain it face to face.",
+          rep: "It's a long story, and I'd rather not go into it over the phone.",
         },
         {
           lesson: U3,
@@ -2345,6 +3903,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "stop messing about",
           ],
           dict: "mess about",
+          err: {
+            p: [
+              "You'll break something",
+              "if you keep messing about",
+              "at the wiring.",
+            ],
+            i: 2,
+            fix: "with the wiring.",
+            why: "We say 'mess about with' something, not 'at'.",
+          },
+          sit: "Your brother is poking around inside the fuse box without any electrical training. You want him to stop before he is hurt.",
+          rep: "Stop messing about with the fuse box, or you'll black out the whole street.",
         },
         {
           lesson: U3,
@@ -2358,6 +3928,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "refer to someone as",
           ],
           dict: "refer to",
+          err: {
+            p: [
+              "In his speech,",
+              "the chairman referred",
+              "about the recent scandal only briefly.",
+            ],
+            i: 2,
+            fix: "to the recent scandal only briefly.",
+            why: "'Refer' is followed by 'to', not 'about'.",
+          },
+          sit: "You are reviewing a long speech by a company boss. You notice he touched upon the scandal only in passing, in one sentence.",
+          rep: "He only mentioned the scandal once, when he referred to it as 'last year's difficulties'.",
         },
         {
           lesson: U3,
@@ -2372,6 +3954,19 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
           ],
           dict: "run something past someone",
           say: "run something past",
+          err: {
+            p: [
+              "Before I submit the proposal,",
+              "could I run",
+              "the budget figures to you first?",
+            ],
+            i: 2,
+            fix: "the budget figures past you first?",
+            alt: ["the budget figures by you first?"],
+            why: "We say 'run something past someone', not 'to someone'.",
+          },
+          sit: "You have drafted a budget and want your manager's opinion before sending it to the board.",
+          rep: "Could I run these budget figures past you before I send them to the board at four?",
         },
         {
           lesson: U3,
@@ -2385,6 +3980,14 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "a serious setback",
           ],
           dict: "set back",
+          err: {
+            p: ["Floods have", "set the project", "back with two months."],
+            i: 2,
+            fix: "back by two months.",
+            why: "We say 'set something back by' a period of time.",
+          },
+          sit: "A construction manager explains why the new library will open later than planned because of bad weather.",
+          rep: "The flooding in March set us back by nearly two months, so we won't open until September.",
         },
         {
           lesson: U3,
@@ -2398,6 +4001,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "shy away from responsibility",
           ],
           dict: "shy away from",
+          err: {
+            p: [
+              "She never",
+              "shies away",
+              "of difficult conversations with her staff.",
+            ],
+            i: 2,
+            fix: "from difficult conversations with her staff.",
+            why: "The phrasal verb is 'shy away from', not 'of'.",
+          },
+          sit: "You describe a manager you admire, who always confronts awkward issues with staff directly instead of avoiding them.",
+          rep: "Our director never shies away from firing people when it's necessary, which I respect.",
         },
         {
           lesson: U3,
@@ -2411,6 +4026,14 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "stem from the fact that",
           ],
           dict: "stem from",
+          err: {
+            p: ["Her fear of flying", "stem from", "a childhood accident."],
+            i: 1,
+            fix: "stems from",
+            why: "The singular subject 'fear' needs 'stems'.",
+          },
+          sit: "A therapist is asked where a patient's phobia of aeroplanes originates, and gives the likely root cause.",
+          rep: "I think my fear of flying stems from that turbulent trip to Cairo when I was seven.",
         },
         {
           lesson: U3,
@@ -2424,6 +4047,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "a distinctive flavour",
           ],
           dict: "distinctive",
+          err: {
+            p: [
+              "The tower's most",
+              "distinguish feature",
+              "is its leaning top.",
+            ],
+            i: 1,
+            fix: "distinctive feature",
+            why: "The adjective is 'distinctive', not 'distinguish'.",
+          },
+          sit: "A tour guide points to a famous building and tells visitors what makes it instantly recognisable among all the others.",
+          rep: "The most distinctive feature of this cathedral is the single green spire on its roof.",
         },
         {
           lesson: U3,
@@ -2437,6 +4072,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "exceptionally well",
           ],
           dict: "exceptionally",
+          err: {
+            p: [
+              "The exam was",
+              "exceptional difficult,",
+              "and hardly anyone finished it.",
+            ],
+            i: 1,
+            fix: "exceptionally difficult,",
+            why: "An adverb ('exceptionally') modifies the adjective 'difficult'.",
+          },
+          sit: "You come out of a maths test and tell a friend that it was far harder than any previous paper.",
+          rep: "That calculus paper was exceptionally difficult; I only got through half the questions.",
         },
         {
           lesson: U3,
@@ -2450,6 +4097,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "heartfelt gratitude",
           ],
           dict: "heartfelt",
+          err: {
+            p: [
+              "She thanked us",
+              "with such heartful",
+              "emotion that we all cried.",
+            ],
+            i: 1,
+            fix: "with such heartfelt",
+            why: "The correct adjective is 'heartfelt', not 'heartful'.",
+          },
+          sit: "You attended a wedding where the bride's speech to her parents was deeply sincere and moved everybody.",
+          rep: "She spoke with such heartfelt emotion about her late grandmother that nobody had dry eyes.",
         },
         {
           lesson: U3,
@@ -2463,6 +4122,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "a symmetrical shape",
           ],
           dict: "symmetrical",
+          err: {
+            p: [
+              "The palace is",
+              "high symmetrical,",
+              "with identical wings on either side.",
+            ],
+            i: 1,
+            fix: "highly symmetrical,",
+            why: "We use the adverb 'highly' before 'symmetrical'.",
+          },
+          sit: "You describe a stately building to a friend: the left side is an almost perfect mirror of the right.",
+          rep: "The garden design is highly symmetrical, with matching fountains on both sides of the path.",
         },
         {
           lesson: U3,
@@ -2472,6 +4143,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
           ans: "highly",
           col: ["highly thought of", "highly regarded", "be well thought of"],
           dict: "highly",
+          err: {
+            p: [
+              "Her colleagues say",
+              "she is highly",
+              "thought about in the company.",
+            ],
+            i: 2,
+            fix: "thought of in the company.",
+            why: "We say 'think highly of' or 'be highly thought of', not 'about'.",
+          },
+          sit: "A recruiter asks you for a reference. You want to say that everyone at your old firm respects a certain engineer.",
+          rep: "Priya is highly thought of by everyone in the engineering department.",
         },
         {
           lesson: U3,
@@ -2481,6 +4164,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
           ans: "relatively",
           col: ["relatively easy", "relatively few", "relatively speaking"],
           dict: "relatively",
+          err: {
+            p: [
+              "Given the weather forecast,",
+              "the delay was",
+              "relative unsurprising.",
+            ],
+            i: 2,
+            fix: "relatively unsurprising.",
+            why: "An adverb ('relatively') is needed to modify an adjective.",
+          },
+          sit: "The airport announces a late departure, but there has been heavy snow all night, so nobody is shocked. You comment on it.",
+          rep: "With all this snow, the delay was relatively unsurprising, so I'd already brought a book.",
         },
         {
           lesson: U3,
@@ -2490,6 +4185,14 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
           ans: "remarkably",
           col: ["remarkably well", "remarkably similar", "remarkably quick"],
           dict: "remarkably",
+          err: {
+            p: ["The old town", "looked remarkable", "beautiful at sunrise."],
+            i: 1,
+            fix: "looked remarkably",
+            why: "We use the adverb 'remarkably' to modify 'beautiful'.",
+          },
+          sit: "You are showing holiday photos of a medieval village in the early morning light and describe it to your friends.",
+          rep: "The old harbour was remarkably beautiful at dawn, with mist over the water.",
         },
         {
           lesson: U3,
@@ -2499,6 +4202,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
           ans: "stark",
           col: ["in stark contrast to", "a stark reminder", "a stark warning"],
           dict: "stark",
+          err: {
+            p: [
+              "The luxury hotels",
+              "stand in stark",
+              "contrast of the poor villages nearby.",
+            ],
+            i: 2,
+            fix: "contrast to the poor villages nearby.",
+            why: "We say 'in contrast to' something.",
+          },
+          sit: "You visit a resort area and are struck by how rich the coast is compared with the poor inland settlements.",
+          rep: "The glass towers on the coast are in stark contrast to the tin-roofed homes just inland.",
         },
         {
           lesson: U3,
@@ -2512,6 +4227,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "a unique feature",
           ],
           dict: "unique",
+          err: {
+            p: [
+              "The dish is",
+              "an unique",
+              "combination of sweet and spicy flavours.",
+            ],
+            i: 1,
+            fix: "a unique",
+            why: "We use 'a' before 'unique' because it begins with a /j/ sound.",
+          },
+          sit: "A food critic tries a dessert mixing chilli and chocolate and says nobody else makes anything like it.",
+          rep: "The chef's chilli and mango sorbet is a unique combination that I've never tasted anywhere else.",
         },
         {
           lesson: U3,
@@ -2521,6 +4248,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
           ans: "unsolved",
           col: ["an unsolved crime", "an unsolved case", "an unsolved problem"],
           dict: "unsolved",
+          err: {
+            p: [
+              "The disappearance remains",
+              "a unsolved mystery",
+              "to this day.",
+            ],
+            i: 1,
+            fix: "an unsolved mystery",
+            why: "We use 'an' before a vowel sound: 'an unsolved'.",
+          },
+          sit: "A documentary host introduces a case about a ship that vanished in 1920 and was never explained.",
+          rep: "The vanishing of the Mary Rose remains an unsolved mystery after a hundred years of searching.",
         },
         {
           lesson: U3,
@@ -2534,6 +4273,14 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "adversity and hardship",
           ],
           dict: "adversity",
+          err: {
+            p: ["She showed great courage", "in the face", "from adversity."],
+            i: 2,
+            fix: "of adversity.",
+            why: "The set phrase is 'in the face of adversity'.",
+          },
+          sit: "You admire your grandmother, who raised four children alone after losing her home and her husband in the same year.",
+          rep: "My grandmother brought up four kids alone, and I admire how she handled adversity.",
         },
         {
           lesson: U3,
@@ -2547,6 +4294,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "the brevity of a message",
           ],
           dict: "brevity",
+          err: {
+            p: [
+              "I appreciated the",
+              "brief of her report,",
+              "which was only one page long.",
+            ],
+            i: 1,
+            fix: "brevity of her report,",
+            why: "The noun is 'brevity', not 'brief'.",
+          },
+          sit: "A busy director thanks an analyst whose summary got to the point on a single page.",
+          rep: "I really liked the brevity of your summary; I read it between two meetings.",
         },
         {
           lesson: U3,
@@ -2556,6 +4315,14 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
           ans: "chunk",
           col: ["a big chunk of", "a chunk of time", "a chunk of cheese"],
           dict: "chunk",
+          err: {
+            p: ["A large chunk", "from my salary", "goes on rent every month."],
+            i: 1,
+            fix: "of my salary",
+            why: "We say 'a chunk of' something.",
+          },
+          sit: "You are complaining to a friend about how expensive living in the capital is, as your housing eats most of your pay.",
+          rep: "A huge chunk of my wages disappears on rent before I've even bought food.",
         },
         {
           lesson: U3,
@@ -2569,6 +4336,14 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "rock a cradle",
           ],
           dict: "cradle",
+          err: {
+            p: ["Greece is often", "called the cradle", "from democracy."],
+            i: 2,
+            fix: "of democracy.",
+            why: "We say 'the cradle of' something.",
+          },
+          sit: "A history teacher explains to pupils why a certain Mediterranean country matters to the origin of modern political systems.",
+          rep: "Mesopotamia is often called the cradle of civilisation, because writing began there.",
         },
         {
           lesson: U3,
@@ -2578,6 +4353,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
           ans: "mantra",
           col: ["a personal mantra", "the company's mantra", "repeat a mantra"],
           dict: "mantra",
+          err: {
+            p: [
+              "Over the years, 'keep it simple'",
+              "has became",
+              "my personal mantra.",
+            ],
+            i: 1,
+            fix: "has become",
+            why: "The present perfect needs the past participle 'become'.",
+          },
+          sit: "A designer is asked in an interview what principle guides their work every day.",
+          rep: "Honestly, 'less is more' is my mantra when I'm laying out a page.",
         },
         {
           lesson: U3,
@@ -2591,6 +4378,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "a central protagonist",
           ],
           dict: "protagonist",
+          err: {
+            p: [
+              "The protagonist",
+              "of the novel",
+              "are a young detective with a secret.",
+            ],
+            i: 2,
+            fix: "is a young detective with a secret.",
+            why: "'Protagonist' is singular, so it takes 'is'.",
+          },
+          sit: "In a book club you explain who the central character of the story you just read is.",
+          rep: "The protagonist is a widowed baker who secretly investigates burglaries.",
         },
         {
           lesson: U3,
@@ -2604,6 +4403,14 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "a good punch line",
           ],
           dict: "punchline",
+          err: {
+            p: ["He told the joke", "so badly that", "he ruin the punch line."],
+            i: 2,
+            fix: "he ruined the punch line.",
+            why: "We need the past tense 'ruined' after 'so badly that' in a past narrative.",
+          },
+          sit: "At a dinner party a guest mangled a joke by rushing and getting the ending wrong, so nobody laughed.",
+          rep: "He forgot the punch line halfway through, so the whole joke fell flat.",
         },
         {
           lesson: U3,
@@ -2617,6 +4424,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "face the repercussions",
           ],
           dict: "repercussion",
+          err: {
+            p: [
+              "The decision could",
+              "have serious repercussions",
+              "to the whole industry.",
+            ],
+            i: 2,
+            fix: "for the whole industry.",
+            why: "We say 'repercussions for' someone or something.",
+          },
+          sit: "A news analyst talks about a new law that might damage many firms and workers in the energy sector.",
+          rep: "This ruling could have serious repercussions for small energy suppliers.",
         },
         {
           lesson: U3,
@@ -2630,6 +4449,14 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "change your stance",
           ],
           dict: "stance",
+          err: {
+            p: ["The company has", "made a firm stance", "against bribery."],
+            i: 1,
+            fix: "taken a firm stance",
+            why: "The collocation is 'take a stance', not 'make a stance'.",
+          },
+          sit: "You read about a firm that publicly refuses to ever pay off officials, and you summarise its position.",
+          rep: "Our university has a clear stance on plagiarism: zero tolerance, with no exceptions.",
         },
         {
           lesson: U3,
@@ -2639,6 +4466,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
           ans: "swirl",
           col: ["a swirl of smoke", "a swirl of colour", "swirl around"],
           dict: "swirl",
+          err: {
+            p: [
+              "A swirl",
+              "from dust",
+              "rose behind the car as it drove away.",
+            ],
+            i: 1,
+            fix: "of dust",
+            why: "We say 'a swirl of' something.",
+          },
+          sit: "You watch a car speed off down a dry country track and describe what it leaves behind.",
+          rep: "A swirl of leaves followed me down the street as the wind picked up.",
         },
         {
           lesson: U3,
@@ -2652,6 +4491,15 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "seen with the naked eye",
           ],
           dict: "naked eye",
+          err: {
+            p: ["The planet is", "just visible", "for the naked eye."],
+            i: 2,
+            fix: "to the naked eye.",
+            alt: ["with the naked eye."],
+            why: "We say 'visible to the naked eye'.",
+          },
+          sit: "On a clear night you point out a faint bright dot in the sky to a child without using binoculars.",
+          rep: "You can see Jupiter with the naked eye tonight, if you look just above the roof.",
         },
         {
           lesson: U3,
@@ -2665,6 +4513,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "accumulate experience",
           ],
           dict: "accumulate",
+          err: {
+            p: [
+              "Students slowly",
+              "accumulate knowledges",
+              "over many years of study.",
+            ],
+            i: 1,
+            fix: "accumulate knowledge",
+            why: "'Knowledge' is uncountable and has no plural.",
+          },
+          sit: "A professor tells new undergraduates how learning works across a whole degree, bit by bit.",
+          rep: "Over a career, you accumulate knowledge without even noticing it.",
         },
         {
           lesson: U3,
@@ -2674,6 +4534,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
           ans: "boost",
           col: ["boost confidence", "boost sales", "boost the economy"],
           dict: "boost",
+          err: {
+            p: [
+              "A short walk",
+              "can boost up",
+              "your energy levels in the afternoon.",
+            ],
+            i: 1,
+            fix: "can boost",
+            why: "'Boost' is a transitive verb and does not take 'up' here.",
+          },
+          sit: "Your colleague is yawning at three o'clock, and you suggest something quick and healthy instead of coffee.",
+          rep: "A ten-minute stroll will boost your energy better than another espresso.",
         },
         {
           lesson: U3,
@@ -2687,6 +4559,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "complicate the issue",
           ],
           dict: "complicate",
+          err: {
+            p: [
+              "To complicate",
+              "the matters further,",
+              "a train strike began that morning.",
+            ],
+            i: 1,
+            fix: "matters further,",
+            why: "The fixed phrase is 'to complicate matters' without 'the'.",
+          },
+          sit: "You are telling a story about a chaotic trip home in which a second problem arrived on top of the first.",
+          rep: "Our flight was cancelled, and to complicate matters, my phone died at the same time.",
         },
         {
           lesson: U3,
@@ -2700,6 +4584,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "deepen a friendship",
           ],
           dict: "deepen",
+          err: {
+            p: [
+              "Reading widely",
+              "can deep",
+              "your understanding of other cultures.",
+            ],
+            i: 1,
+            fix: "can deepen",
+            why: "The verb is 'deepen', not 'deep'.",
+          },
+          sit: "A librarian recommends novels set in other countries to a student who wants to know more about the world.",
+          rep: "Living abroad really helped to deepen my understanding of how families work in Japan.",
         },
         {
           lesson: U3,
@@ -2713,6 +4609,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "determine whether",
           ],
           dict: "determine",
+          err: {
+            p: [
+              "The inquiry aims",
+              "to determinate the facts",
+              "before blaming anyone.",
+            ],
+            i: 1,
+            fix: "to determine the facts",
+            why: "The verb is 'determine', not 'determinate'.",
+          },
+          sit: "A spokesperson explains the purpose of an official investigation into a factory fire.",
+          rep: "The panel's first job is to determine the facts about what caused the fire.",
         },
         {
           lesson: U3,
@@ -2726,6 +4634,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "draw on past experience",
           ],
           dict: "draw on",
+          err: {
+            p: [
+              "In the interview,",
+              "she drew in",
+              "her experience of working abroad.",
+            ],
+            i: 1,
+            fix: "she drew on",
+            why: "We say 'draw on' experience.",
+          },
+          sit: "A candidate answers a tough interview question by using what she learned in her previous jobs overseas.",
+          rep: "I drew on my years of teaching in Seoul to handle the difficult parents' meeting.",
         },
         {
           lesson: U3,
@@ -2735,6 +4655,19 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
           ans: "establish",
           col: ["build a rapport", "a good rapport", "a rapport with clients"],
           dict: "rapport",
+          err: {
+            p: [
+              "A good teacher",
+              "can quickly",
+              "make a rapport with students.",
+            ],
+            i: 2,
+            fix: "establish a rapport with students.",
+            alt: ["build a rapport with students."],
+            why: "The collocation is 'establish' (or 'build') a rapport, not 'make'.",
+          },
+          sit: "A head teacher describes the key skill of a new colleague who is instantly liked by even the shyest pupils.",
+          rep: "In the first lesson I try to establish a rapport by learning every pupil's name.",
         },
         {
           lesson: U3,
@@ -2744,6 +4677,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
           ans: "exude",
           col: ["exude charm", "exude calm", "exude warmth"],
           dict: "exude",
+          err: {
+            p: [
+              "The candidate walked in",
+              "and seemed",
+              "to exude of confidence.",
+            ],
+            i: 2,
+            fix: "to exude confidence.",
+            why: "'Exude' is transitive and takes no preposition.",
+          },
+          sit: "You watch a job applicant stride into the room, smile and shake hands, and you can feel how self-assured he is.",
+          rep: "She walked on stage and seemed to exude confidence from the first word.",
         },
         {
           lesson: U3,
@@ -2753,6 +4698,14 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
           ans: "heeded",
           col: ["heed a warning", "heed a call", "fail to heed"],
           dict: "heed",
+          err: {
+            p: ["If only he", "had heeded", "to his doctor's advice!"],
+            i: 2,
+            fix: "his doctor's advice!",
+            why: "'Heed' is transitive and takes no 'to'.",
+          },
+          sit: "A man ignored his doctor's warning about his heart and is now in hospital; his sister sighs about it.",
+          rep: "If only he'd heeded the warning about his blood pressure, he wouldn't be here.",
         },
         {
           lesson: U3,
@@ -2766,6 +4719,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "meet a deadline",
           ],
           dict: "criteria",
+          err: {
+            p: [
+              "Only candidates who",
+              "meet to the criteria",
+              "will be invited to interview.",
+            ],
+            i: 1,
+            fix: "meet the criteria",
+            why: "'Meet' is transitive here; no 'to'.",
+          },
+          sit: "An HR officer explains who gets shortlisted for a vacancy after many applications arrive.",
+          rep: "I'm afraid your application doesn't meet the criteria, because we require five years' experience.",
         },
         {
           lesson: U3,
@@ -2779,6 +4744,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "strike up a friendship with",
           ],
           dict: "strike up",
+          err: {
+            p: [
+              "On the trip, she",
+              "stroke up",
+              "a friendship with a Canadian student.",
+            ],
+            i: 1,
+            fix: "struck up",
+            why: "The past tense of 'strike' is 'struck'.",
+          },
+          sit: "You describe how a shy friend met someone friendly on a coach tour and they got on at once.",
+          rep: "I struck up a friendship with a retired pilot on the long train to Vienna.",
         },
         {
           lesson: U3,
@@ -2792,6 +4769,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "thwart someone's ambitions",
           ],
           dict: "thwart",
+          err: {
+            p: [
+              "The sudden storm",
+              "thwarted to our",
+              "expectations of a relaxing weekend.",
+            ],
+            i: 1,
+            fix: "thwarted our",
+            why: "'Thwart' is transitive and takes no preposition.",
+          },
+          sit: "You planned a calm weekend on the beach, but terrible weather ruined it. You tell your colleagues on Monday.",
+          rep: "The rain thwarted our expectations of a lazy weekend by the sea.",
         },
         {
           lesson: U3,
@@ -2802,6 +4791,14 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
           col: ["armed with facts", "armed with a camera", "heavily armed"],
           dict: "armed",
           say: "armed with",
+          err: {
+            p: ["She arrived at", "the meeting armed", "by facts and figures."],
+            i: 2,
+            fix: "with facts and figures.",
+            why: "We say 'armed with' knowledge or tools.",
+          },
+          sit: "You describe a colleague who came to a tough negotiation fully prepared with statistics and documents.",
+          rep: "I went into the salary talk armed with three job offers and a spreadsheet.",
         },
         {
           lesson: U3,
@@ -2812,6 +4809,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
           col: ["fully compatible", "compatible software", "compatible with"],
           dict: "compatible",
           say: "compatible with",
+          err: {
+            p: [
+              "Unfortunately, this new software isn't",
+              "compatible to",
+              "older computers.",
+            ],
+            i: 1,
+            fix: "compatible with",
+            why: "The adjective collocates with 'with': 'compatible with'.",
+          },
+          sit: "A customer asks whether a new app will run on a ten-year-old laptop, and the shop assistant checks the specifications.",
+          rep: "I'm afraid this printer isn't compatible with Macs, so you'd need the other model.",
         },
         {
           lesson: U3,
@@ -2821,6 +4830,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
           ans: "diluted",
           col: ["diluted with water", "a diluted version of", "diluted juice"],
           dict: "dilute",
+          err: {
+            p: [
+              "The juice tasted",
+              "too diluting;",
+              "someone had added far too much water.",
+            ],
+            i: 1,
+            fix: "too diluted;",
+            why: "The past participle 'diluted' describes the result.",
+          },
+          sit: "You take a sip of squash at a children's party and it is almost colourless and flavourless.",
+          rep: "This coffee is so diluted that it tastes like warm water.",
         },
         {
           lesson: U3,
@@ -2834,6 +4855,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "find it intimidating",
           ],
           dict: "intimidating",
+          err: {
+            p: [
+              "Speaking in front of",
+              "two hundred people",
+              "is a intimidating prospect.",
+            ],
+            i: 2,
+            fix: "is an intimidating prospect.",
+            why: "We use 'an' before a vowel sound.",
+          },
+          sit: "You are about to give your first keynote talk to a huge hall full of strangers, and your knees feel weak.",
+          rep: "Honestly, the idea of a panel of six professors staring at me is intimidating.",
         },
         {
           lesson: U3,
@@ -2847,6 +4880,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "seem plausible",
           ],
           dict: "plausible",
+          err: {
+            p: [
+              "His explanation sounded",
+              "plausibly, but",
+              "I didn't quite believe it.",
+            ],
+            i: 1,
+            fix: "plausible, but",
+            why: "After 'sounded' we need an adjective, not an adverb.",
+          },
+          sit: "A colleague gives a neat excuse for being late, and it seems reasonable, yet something about it feels off.",
+          rep: "The story about the broken lift sounds plausible, but I'll check with security.",
         },
         {
           lesson: U3,
@@ -2860,6 +4905,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "a straightforward task",
           ],
           dict: "straightforward",
+          err: {
+            p: [
+              "The instructions were clear",
+              "and the process",
+              "was straight forward.",
+            ],
+            i: 2,
+            fix: "was straightforward.",
+            why: "'Straightforward' is written as one word.",
+          },
+          sit: "You tell a friend that renewing your passport online was quick and caused no trouble at all.",
+          rep: "Applying for the visa was straightforward; I only filled in one form.",
         },
         {
           lesson: U3,
@@ -2873,6 +4930,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "an undervalued asset",
           ],
           dict: "undervalue",
+          err: {
+            p: [
+              "Many nurses in public hospitals",
+              "feel undervaluing and",
+              "underpaid despite their long hours.",
+            ],
+            i: 1,
+            fix: "feel undervalued and",
+            why: "We need the past participle 'undervalued' after 'feel'.",
+          },
+          sit: "You talk about a profession whose staff work hard but receive little credit or money.",
+          rep: "I've been here for ten years and still feel undervalued by the management.",
         },
         {
           lesson: U3,
@@ -2886,6 +4955,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "a far cry from what I expected",
           ],
           dict: "far cry",
+          err: {
+            p: [
+              "Her tiny flat is",
+              "a far cry",
+              "to the mansion she grew up in.",
+            ],
+            i: 2,
+            fix: "from the mansion she grew up in.",
+            why: "We say 'a far cry from' something.",
+          },
+          sit: "You visit a friend's cramped rented room and remember the huge country house where she was raised.",
+          rep: "This noisy student bedsit is a far cry from the quiet villa we had at home.",
         },
         {
           lesson: U3,
@@ -2899,6 +4980,19 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "string two words together",
           ],
           dict: "string together",
+          err: {
+            p: [
+              "I was so nervous",
+              "that I couldn't",
+              "tie a sentence together.",
+            ],
+            i: 2,
+            fix: "string a sentence together.",
+            alt: ["put a sentence together."],
+            why: "The idiom is 'string a sentence together'.",
+          },
+          sit: "In front of a famous author you admire, your mind went blank and you only managed to stutter.",
+          rep: "When she walked up to me, I couldn't string a sentence together.",
         },
         {
           lesson: U3,
@@ -2912,6 +5006,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "a different walk of life",
           ],
           dict: "walk of life",
+          err: {
+            p: [
+              "The club welcomes",
+              "people from many different",
+              "walks in life.",
+            ],
+            i: 2,
+            fix: "walks of life.",
+            why: "The set phrase is 'walks of life'.",
+          },
+          sit: "You describe a community choir that has members who are bankers, bus drivers, students and pensioners.",
+          rep: "Our football club has players from all different walks of life, from plumbers to doctors.",
         },
         {
           lesson: U3,
@@ -2921,6 +5027,14 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
           ans: "vacant",
           col: ["a vacant stare", "a vacant look", "a vacant expression"],
           dict: "vacant",
+          err: {
+            p: ["Whenever he talks about taxes,", "her eyes", "goes vacant."],
+            i: 2,
+            fix: "go vacant.",
+            why: "The plural subject 'eyes' needs 'go'.",
+          },
+          sit: "You notice that when your uncle starts a dull lecture, your cousin stares at nothing and clearly stops listening.",
+          rep: "Whenever Dad explains his tax return, my eyes go vacant after the first minute.",
         },
         {
           lesson: U3,
@@ -2930,6 +5044,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
           ans: "case",
           col: ["a classic case of", "a case of bad luck", "more a case of"],
           dict: "case",
+          err: {
+            p: [
+              "It's not that I dislike her;",
+              "it's more a case",
+              "about not having enough time.",
+            ],
+            i: 2,
+            fix: "of not having enough time.",
+            why: "The phrase is 'a case of' followed by a noun or -ing form.",
+          },
+          sit: "A friend thinks you are avoiding her invitations. You want to explain the real reason.",
+          rep: "It's not that I'm lazy; it's more a case of having three jobs at the same time.",
         },
         {
           lesson: U3,
@@ -2939,6 +5065,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
           ans: "loop",
           col: ["keep me in the loop", "in the loop", "out of the loop"],
           dict: "in the loop",
+          err: {
+            p: [
+              "Please keep me",
+              "on the loop",
+              "about any changes to the schedule.",
+            ],
+            i: 1,
+            fix: "in the loop",
+            why: "The idiom is 'in the loop'.",
+          },
+          sit: "You are going on holiday during a project and ask your team to send you updates on anything important.",
+          rep: "Please keep me in the loop while I'm in Peru, even if the news is boring.",
         },
         {
           lesson: U3,
@@ -2952,6 +5090,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "get something straight",
           ],
           dict: "get something straight",
+          err: {
+            p: [
+              "Let me get",
+              "this straightly:",
+              "you booked the flights without checking the dates?",
+            ],
+            i: 1,
+            fix: "this straight:",
+            why: "'Straight' is used as an adverb without -ly in this idiom.",
+          },
+          sit: "Your flatmate has just admitted something that sounds absurd, and you want to confirm you heard correctly while sounding annoyed.",
+          rep: "Let me get this straight: you lent my car to a stranger you met online?",
         },
         {
           lesson: U3,
@@ -2961,6 +5111,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
           ans: "go",
           col: ["always on the go", "on the go all day", "a snack on the go"],
           dict: "on the go",
+          err: {
+            p: [
+              "I've been",
+              "in the go",
+              "since six this morning, so I'm exhausted.",
+            ],
+            i: 1,
+            fix: "on the go",
+            why: "The idiom is 'on the go'.",
+          },
+          sit: "You finish a long, hectic day of errands, meetings and cooking and finally sit down on the sofa.",
+          rep: "I've been on the go since the school run at seven, and I haven't eaten yet.",
         },
         {
           lesson: U3,
@@ -2974,6 +5136,14 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "rooted in tradition",
           ],
           dict: "rooted to the spot",
+          err: {
+            p: ["When she saw the snake,", "she stood rooted", "at the spot."],
+            i: 2,
+            fix: "to the spot.",
+            why: "The idiom is 'rooted to the spot'.",
+          },
+          sit: "You recall a moment when you froze with terror as a large dog suddenly ran towards you on a footpath.",
+          rep: "When the car skidded towards me, I stood rooted to the spot and couldn't even scream.",
         },
         {
           lesson: U3,
@@ -2987,6 +5157,14 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             "take great exception to",
           ],
           dict: "take exception to",
+          err: {
+            p: ["He took exception", "at my comment", "and left the room."],
+            i: 1,
+            fix: "to my comment",
+            why: "We say 'take exception to' something.",
+          },
+          sit: "A colleague stormed out of the office after you made a joke about his presentation, and you think he overreacted.",
+          rep: "I think he took exception to my joke about his tie, though I meant no harm.",
         },
         {
           lesson: U3,
@@ -2996,6 +5174,18 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
           ans: "fro",
           col: ["walk to and fro", "swing to and fro", "sway to and fro"],
           dict: "to and fro",
+          err: {
+            p: [
+              "Hypnotised, she watched the pendulum",
+              "swing slowly",
+              "to and from.",
+            ],
+            i: 2,
+            fix: "to and fro.",
+            why: "The fixed expression is 'to and fro'.",
+          },
+          sit: "You describe a clock in an old hall, where the weight moves slowly left and right, again and again.",
+          rep: "The ferry rocked gently to and fro in the harbour all night.",
         },
       ];
       const FORKS = [
@@ -3239,6 +5429,32 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
           exd_fork: "Which words go with the key word?",
           exn_sort: "Categories",
           exd_sort: "Sort phrases into groups",
+          roundInfo: "In this round: {0} tasks, new to you: {1}",
+          boardInfo:
+            "{0} boards of up to 6 pairs. You finish when every phrase is connected.",
+          start: "Start",
+          finish: "Finish round",
+          qOf: "Question {0} of {1}",
+          boardOf: "Board {0} of {1} · {2} of {3} pairs connected",
+          setOf: "Set {0} of {1}",
+          nextBoard: "Next board",
+          seeResult: "See result",
+          exn_err: "Errors",
+          exd_err: "Find the mistake and correct it",
+          exn_sit: "Situations",
+          exd_sit: "What would you say?",
+          rSort: "Categories: result",
+          rErr: "Errors: result",
+          rSit: "Situations: result",
+          errStep1: "Step 1. Tap the part of the sentence that has a mistake.",
+          errStep2:
+            "Step 2. Write the correct version of the highlighted part.",
+          errNot: "Not this part. Try again.",
+          errHl: "The mistake is highlighted for you.",
+          errHint: "Correct, but you needed a hint.",
+          errAnswer: "The correct version is: ",
+          sitQ: "What would you say?",
+
           mistakes: "Mistakes",
           noMistakes: "No mistakes. Great work!",
           addRev: "Add these words to review",
@@ -3348,6 +5564,7 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
       let S = {
         prog: {},
         batches: {},
+        ex: {},
         set: {
           sel: [],
           mode: "today",
@@ -3374,6 +5591,7 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             if (o && typeof o === "object") {
               S.prog = o.prog || {};
               S.batches = o.batches || {};
+              S.ex = o.ex && typeof o.ex === "object" ? o.ex : {};
               S.set = Object.assign(S.set, o.set || {});
             }
           }
@@ -3687,12 +5905,41 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
       }
 
       /* ============ exercises ============ */
-      const EXIDS = ["match", "gap", "quiz", "dict", "fork", "sort"];
+      const EXIDS = [
+        "match",
+        "gap",
+        "quiz",
+        "dict",
+        "fork",
+        "sort",
+        "err",
+        "sit",
+      ];
       function exPool() {
         const p = pool();
         return S.set.exSrc === "review" ? p.filter(isAgain) : p;
       }
       const inSel = (o) => !S.set.sel.length || S.set.sel.includes(o.lesson);
+      /* what the student has seen in each exercise: S.ex[type][key]="s" (done right) or "m" (made a mistake) */
+      const exMap = (ty) => S.ex[ty] || (S.ex[ty] = {});
+      function exMark(ty, k, ok) {
+        exMap(ty)[k] = ok ? "s" : "m";
+        save();
+      }
+      function prioritise(list, ty, keyOf) {
+        const m = exMap(ty),
+          a = [],
+          b = [];
+        shuffle(list.slice()).forEach((x) => {
+          const v = m[keyOf(x)];
+          (!v || v === "m" ? a : b).push(x);
+        });
+        return a.concat(b);
+      }
+      const newCount = (list, ty, keyOf) => {
+        const m = exMap(ty);
+        return list.filter((x) => !m[keyOf(x)]).length;
+      };
       function variants(en) {
         const exp = (s) => {
           const m = s.match(/\(([^)]*)\)/);
@@ -3709,36 +5956,98 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
         });
         return [...out].map(norm);
       }
+      const cardKey = (c) => c.en;
+      const forkKey = (f) => f.lesson + "|" + f.word;
+      const sortKey = (s) => s.lesson + "|" + s.title;
+      const errSentence = (c) =>
+        c.err.p.map((p, i) => (i === c.err.i ? c.err.fix : p)).join(" ");
+      function buildSit(c, src) {
+        let others = shuffle(
+          src.filter((o) => o.en !== c.en && o.rep && o.rep !== c.rep),
+        );
+        if (others.length < 3)
+          others = others.concat(
+            shuffle(
+              CARDS.filter(
+                (o) =>
+                  o.en !== c.en &&
+                  o.rep &&
+                  o.rep !== c.rep &&
+                  !others.includes(o),
+              ),
+            ),
+          );
+        const d = [];
+        others.forEach((o) => {
+          if (d.length < 3 && !d.includes(o.rep)) d.push(o.rep);
+        });
+        return { c, right: c.rep, opts: shuffle([c.rep, ...d]) };
+      }
+      function resetTask() {
+        X.step = 1;
+        X.miss = 0;
+        X.hl = false;
+        X.badTap = null;
+        X.ok = false;
+        X.fb = null;
+        X.val = "";
+        X.hint = false;
+        X.pick = null;
+        X.sel = [];
+        X.checked = false;
+      }
       function startEx(ty) {
         const p = exPool();
-        X = { type: ty, wrong: [], i: 0, sc: 0, q: [], added: false };
+        X = {
+          type: ty,
+          wrong: [],
+          wrongF: [],
+          i: 0,
+          sc: 0,
+          tot: 0,
+          q: [],
+          added: false,
+          go: false,
+          fin: false,
+          nw: 0,
+        };
+        resetTask();
         if (ty === "fork") {
-          X.q = shuffle(FORKS.filter(inSel)).map((f) => ({
+          const list = FORKS.filter(inSel);
+          X.nw = newCount(list, "fork", forkKey);
+          X.q = prioritise(list, "fork", forkKey).map((f) => ({
             f,
             opts: shuffle([...f.ok, ...f.bad]),
           }));
-          X.sel = [];
+          X.k = (q) => forkKey(q.f);
         } else if (ty === "sort") {
-          X.sets = SORTS.filter(inSel);
+          const list = SORTS.filter(inSel);
+          X.nw = newCount(list, "sort", sortKey);
+          X.sets = prioritise(list, "sort", sortKey);
+          X.q = X.sets;
           X.s = 0;
+          X.k = sortKey;
+          X.lastWrong = [];
           if (X.sets.length) initSort();
         } else if (ty === "match") {
-          const seen = new Set(),
-            items = [];
-          shuffle(p.slice()).forEach((c) => {
-            if (items.length < 6 && !seen.has(mean(c))) {
-              seen.add(mean(c));
-              items.push(c);
-            }
-          });
-          X.items = items;
-          X.L = shuffle(items.map((c) => c.en));
-          X.R = shuffle(items.map((c) => c.en));
-          X.done = [];
-          X.pend = null;
-          X.flash = null;
+          const list = prioritise(p, "match", cardKey);
+          X.nw = newCount(p, "match", cardKey);
+          const boards = [];
+          for (let i = 0; i < list.length; i += 6)
+            boards.push(list.slice(i, i + 6));
+          if (boards.length > 1 && boards[boards.length - 1].length === 1) {
+            const last = boards.pop();
+            boards[boards.length - 1].push(last[0]);
+          }
+          X.boards = boards;
+          X.b = 0;
+          X.n = list.length;
+          X.doneAll = [];
+          X.q = boards;
+          if (boards.length) initBoard();
         } else if (ty === "quiz") {
-          X.q = sample(p, 10).map((c) => {
+          X.nw = newCount(p, "quiz", cardKey);
+          X.q = prioritise(p, "quiz", cardKey).map((c) => {
             const dir = Math.random() < 0.5 ? 0 : 1,
               txt = (o) => (dir ? o.en : mean(o)),
               right = txt(c),
@@ -3752,18 +6061,22 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             });
             return { c, dir, right, opts: shuffle([right, ...d]) };
           });
-          X.pick = null;
-        } else X.q = sample(p, 10);
-        X.empty =
-          ty === "fork"
-            ? !X.q.length
-            : ty === "sort"
-              ? !X.sets.length
-              : ty === "match"
-                ? X.items.length < 2
-                : !X.q.length;
+          X.k = (q) => q.c.en;
+        } else if (ty === "sit") {
+          const src = p.filter((c) => c.sit && c.rep);
+          X.nw = newCount(src, "sit", cardKey);
+          X.q = prioritise(src, "sit", cardKey).map((c) => buildSit(c, src));
+          X.k = (q) => q.c.en;
+        } else {
+          const src = ty === "err" ? p.filter((c) => c.err) : p;
+          X.nw = newCount(src, ty, cardKey);
+          X.q = prioritise(src, ty, cardKey);
+          X.k = cardKey;
+        }
+        X.empty = ty === "match" ? X.n < 2 : !X.q.length;
         render();
       }
+      const taskCount = () => (X.type === "match" ? X.n : X.q.length);
       function initSort() {
         const s = X.sets[X.s];
         X.cats = Object.keys(s.cats);
@@ -3772,12 +6085,120 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
         X.pick = null;
         X.checked = false;
       }
-      function resultView(label, score, total, note) {
-        const w = [...new Set(X.wrong)];
+      function initBoard() {
+        const b = X.boards[X.b];
+        X.L = shuffle(b.map((c) => c.en));
+        X.R = shuffle(b.map((c) => c.en));
+        X.done = [];
+        X.pend = null;
+        X.flash = null;
+      }
+      function isDone() {
+        if (X.fin) return true;
+        if (X.type === "match") return X.b >= X.boards.length;
+        if (X.type === "sort") return false;
+        return X.i >= X.q.length;
+      }
+      /* "Finish round": keep what was answered and show the result */
+      function answeredNow() {
+        if (X.type === "gap" || X.type === "dict" || X.type === "err")
+          return !!X.fb;
+        if (X.type === "quiz" || X.type === "sit") return X.pick !== null;
+        if (X.type === "fork") return X.checked;
+        return false;
+      }
+      function finishNow() {
+        if (X.type === "match") {
+          if (!X.doneAll.length) {
+            X = null;
+            return;
+          }
+          X.fin = true;
+          return;
+        }
+        if (X.type === "sort") {
+          if (!X.tot) {
+            X = null;
+            return;
+          }
+          X.fin = true;
+          return;
+        }
+        const a = X.i + (answeredNow() ? 1 : 0);
+        if (!a) {
+          X = null;
+          return;
+        }
+        X.q = X.q.slice(0, a);
+        X.i = a;
+        X.fin = true;
+      }
+      function forkCards(list) {
+        const out = [];
+        list.forEach((f) => {
+          const re = new RegExp(
+            "(^|[^a-z'])" +
+              f.word.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") +
+              "([^a-z']|$)",
+            "i",
+          );
+          CARDS.forEach((c) => {
+            if (c.lesson === f.lesson && re.test(c.en) && !out.includes(c.en))
+              out.push(c.en);
+          });
+        });
+        return out;
+      }
+      /* result: items = [{t,n}] shown as the list of mistakes, add = phrases for "Add these words to review" */
+      function resultView(label, score, total, items, add) {
         return `<div class="panel"><h2>${esc(label)}</h2><p class="score">${score} / ${total}</p>
-   ${w.length ? `<div><h3>${esc(t("mistakes"))}</h3><ul class="list">${w.map((e) => `<li><b>${esc(e)}</b> <span class="muted">— ${esc(mean(BY[e]))}</span></li>`).join("")}</ul></div>` : `<p>${esc(t("noMistakes"))}</p>`}
-   ${note || ""}
-   <div class="row">${w.length ? `<button class="btn wide" data-act="x-add" ${X.added ? "disabled" : ""}>${esc(X.added ? t("added") : t("addRev"))}</button>` : ""}<button class="btn wide ghost" data-act="x-again">${esc(t("tryAgain"))}</button><button class="btn wide ghost" data-act="x-back">${esc(t("allEx"))}</button></div></div>`;
+   ${items.length ? `<div><h3>${esc(t("mistakes"))}</h3><ul class="list">${items.map((i) => `<li><b>${esc(i.t)}</b> <span class="muted">— ${esc(i.n)}</span></li>`).join("")}</ul></div>` : `<p>${esc(t("noMistakes"))}</p>`}
+   <div class="row">${add.length ? `<button class="btn wide" data-act="x-add" ${X.added ? "disabled" : ""}>${esc(X.added ? t("added") : t("addRev"))}</button>` : ""}<button class="btn wide ghost" data-act="x-again">${esc(t("tryAgain"))}</button><button class="btn wide ghost" data-act="x-back">${esc(t("allEx"))}</button></div></div>`;
+      }
+      const cardItems = (ens) =>
+        [...new Set(ens)].map((e) => ({ t: e, n: mean(BY[e]) }));
+      function addList() {
+        if (X.type === "fork") return forkCards(X.wrongF);
+        return [...new Set(X.wrong)];
+      }
+      function resultFor() {
+        const ty = X.type,
+          w = [...new Set(X.wrong)];
+        if (ty === "match") {
+          const d = X.doneAll;
+          return resultView(
+            t("rMatch"),
+            d.filter((e) => !w.includes(e)).length,
+            d.length,
+            cardItems(w),
+            w,
+          );
+        }
+        if (ty === "sort")
+          return resultView(t("rSort"), X.sc, X.tot, cardItems(w), w);
+        if (ty === "fork")
+          return resultView(
+            t("rFork"),
+            X.sc,
+            X.q.length,
+            X.wrongF.map((f) => ({ t: f.word + " …", n: whyText(f) })),
+            forkCards(X.wrongF),
+          );
+        return resultView(
+          t(
+            {
+              gap: "rGap",
+              quiz: "rQuiz",
+              dict: "rDict",
+              err: "rErr",
+              sit: "rSit",
+            }[ty],
+          ),
+          X.sc,
+          X.q.length,
+          cardItems(w),
+          w,
+        );
       }
       function renderEx() {
         if (!X) {
@@ -3793,6 +6214,8 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             back +
             `<div class="panel cards-empty"><p class="muted">${esc(X.type === "fork" || X.type === "sort" ? t("exNoSet") : t("exNoPhrases"))}</p></div>`
           );
+        if (!X.go) return back + introView();
+        if (isDone()) return back + resultFor();
         return (
           back +
           {
@@ -3802,18 +6225,26 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             dict: vDict,
             fork: vFork,
             sort: vSort,
+            err: vErr,
+            sit: vSit,
           }[X.type]()
         );
       }
-      const prog = () =>
-        `<div class="bar"><i style="width:${Math.round((X.i / X.q.length) * 100)}%"></i></div>`;
+      function introView() {
+        const n = taskCount();
+        return `<div class="panel"><h2>${esc(t("exn_" + X.type))}</h2><p>${esc(t("roundInfo", n, X.nw))}</p>${X.type === "match" ? `<p class="muted">${esc(t("boardInfo", X.boards.length))}</p>` : ""}
+   <div class="row"><button class="btn wide" data-primary data-act="x-go">${esc(t("start"))}</button></div></div>`;
+      }
+      const head = (label, done, total) =>
+        `<div class="row sp"><span class="cnt">${esc(label)}</span><button class="tog" data-act="x-fin">${esc(t("finish"))}</button></div><div class="bar"><i style="width:${total ? Math.round((done / total) * 100) : 0}%"></i></div>`;
+      const qhead = () => head(t("qOf", X.i + 1, X.q.length), X.i, X.q.length);
       function vMatch() {
-        if (X.done.length === X.items.length)
-          return resultView(
-            t("rMatch"),
-            X.items.length - new Set(X.wrong).size,
-            X.items.length,
-          );
+        const hd = head(
+            t("boardOf", X.b + 1, X.boards.length, X.doneAll.length, X.n),
+            X.doneAll.length,
+            X.n,
+          ),
+          all = X.done.length === X.boards[X.b].length;
         const L = X.L.map((en) => {
           const d = X.done.includes(en);
           return `<button class="opt ${d ? "done" : ""} ${X.pend && X.pend.side === "l" && X.pend.k === en ? "on" : ""} ${X.flash && X.flash.l === en ? "bad" : ""}" data-act="x-m" data-side="l" data-k="${esc(en)}" ${d ? "disabled" : ""}>${esc(en)}</button>`;
@@ -3822,10 +6253,13 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
           const d = X.done.includes(en);
           return `<button class="opt ${d ? "done" : ""} ${X.pend && X.pend.side === "r" && X.pend.k === en ? "on" : ""} ${X.flash && X.flash.r === en ? "bad" : ""}" data-act="x-m" data-side="r" data-k="${esc(en)}" ${d ? "disabled" : ""}>${esc(mean(BY[en]))}</button>`;
         }).join("");
-        return `<div class="panel"><p class="muted">${esc(t("matchHelp"))}</p><div class="mgrid"><div class="col">${L}</div><div class="col">${R}</div></div></div>`;
+        return (
+          hd +
+          `<div class="panel"><p class="muted">${esc(t("matchHelp"))}</p><div class="mgrid"><div class="col">${L}</div><div class="col">${R}</div></div>
+   ${all ? `<button class="btn" data-primary data-act="x-nextb">${esc(X.b >= X.boards.length - 1 ? t("seeResult") : t("nextBoard"))}</button>` : ""}</div>`
+        );
       }
       function vGap() {
-        if (X.i >= X.q.length) return resultView(t("rGap"), X.sc, X.q.length);
         const c = X.q[X.i],
           [a, b] = c.ex.split("___"),
           fb = X.fb;
@@ -3833,7 +6267,7 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
           ? `<b>${esc(c.ans)}</b>`
           : `<span class="muted">_____</span>`;
         return (
-          prog() +
+          qhead() +
           `<div class="panel"><p class="qtext">${esc(a)}${mid}${esc(b)}</p><p class="muted">${esc(t("meaningLbl"))}${esc(mean(c))}</p>${X.hint ? `<p class="muted">${esc(t("firstLetterLbl"))}<b>${esc(c.ans[0])}</b></p>` : ""}
    <input type="text" id="xin" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" aria-label="${esc(t("yourAnswer"))}" value="${esc(X.val || "")}" ${fb ? "disabled" : ""}>
    ${fb ? `<div class="fb ${fb === "ok" ? "ok" : "no"}">${esc(fb === "ok" ? t("correct") : t("answerIs") + c.ans)}</div>` : ""}
@@ -3841,22 +6275,20 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
         );
       }
       function vQuiz() {
-        if (X.i >= X.q.length) return resultView(t("rQuiz"), X.sc, X.q.length);
         const q = X.q[X.i],
           done = X.pick !== null;
         return (
-          prog() +
+          qhead() +
           `<div class="panel"><p class="muted">${esc(q.dir ? t("quizQ1") : t("quizQ0"))}</p><p class="qtext">${esc(q.dir ? mean(q.c) : q.c.en)}</p>
    <div class="opts">${q.opts.map((o, i) => `<button class="opt ${done ? (o === q.right ? "good" : i === X.pick ? "bad" : "") : ""}" data-act="x-opt" data-v="${i}" ${done ? "disabled" : ""}>${esc(o)}</button>`).join("")}</div>
    ${done ? `<button class="btn" data-primary data-act="x-next">${esc(t("next"))}</button>` : ""}</div>`
         );
       }
       function vDict() {
-        if (X.i >= X.q.length) return resultView(t("rDict"), X.sc, X.q.length);
         const c = X.q[X.i],
           fb = X.fb;
         return (
-          prog() +
+          qhead() +
           `<div class="panel"><p class="muted">${esc(t("dictHelp"))}</p>
    <div class="row"><button class="btn ghost wide" data-act="x-say" data-slow="0">${ICON}${esc(t("listen"))}</button><button class="btn ghost wide" data-act="x-say" data-slow="1">${ICON}${esc(t("slower"))}</button></div>
    <input type="text" id="xin" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" aria-label="${esc(t("typeHear"))}" value="${esc(X.val || "")}" ${fb ? "disabled" : ""}>
@@ -3865,12 +6297,11 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
         );
       }
       function vFork() {
-        if (X.i >= X.q.length) return resultView(t("rFork"), X.sc, X.q.length);
         const q = X.q[X.i],
           f = q.f,
           ch = X.checked;
         return (
-          prog() +
+          qhead() +
           `<div class="panel"><p class="muted">${esc(t("forkHelp"))}</p><p class="qtext">${esc(f.word)} …</p>
    <div class="opts">${q.opts
      .map((o, i) => {
@@ -3884,7 +6315,7 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
      })
      .join("")}</div>
    ${ch ? `<div class="fb ${X.fok ? "ok" : "no"}">${esc((X.fok ? t("forkOk") : t("forkNo")) + whyText(f))}</div>` : ""}
-   <div class="row">${ch ? `<button class="btn wide" data-act="x-next">${esc(t("next"))}</button>` : `<button class="btn wide" data-act="x-check" ${X.sel.length ? "" : "disabled"}>${esc(t("check"))}</button>`}</div></div>`
+   <div class="row">${ch ? `<button class="btn wide" data-primary data-act="x-next">${esc(t("next"))}</button>` : `<button class="btn wide" data-act="x-check" ${X.sel.length ? "" : "disabled"}>${esc(t("check"))}</button>`}</div></div>`
         );
       }
       function vSort() {
@@ -3908,16 +6339,56 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
               .join("")}</div></div>`;
           })
           .join("");
-        let score = 0;
-        if (X.checked)
-          X.items.forEach((p) => {
-            if (s.cats[X.place[p]] && s.cats[X.place[p]].includes(p)) score++;
-          });
-        return `<div class="panel"><h3>${esc(sortTitle(s.title))}</h3><p class="muted">${esc(t("sortHelp"))}</p>
+        const score = X.items.length - X.lastWrong.length;
+        const last = X.s >= X.sets.length - 1;
+        return (
+          head(t("setOf", X.s + 1, X.sets.length), X.s, X.sets.length) +
+          `<div class="panel"><h3>${esc(sortTitle(s.title))}</h3><p class="muted">${esc(t("sortHelp"))}</p>
    <div class="pool">${left.map((p) => chip(p, X.pick === p ? "sel" : "")).join("") || `<span class="muted">${esc(t("sortAll"))}</span>`}</div>
    <div class="groups">${gs}</div>
-   ${X.checked ? `<div class="fb ${score === X.items.length ? "ok" : "no"}">${esc(t("sortScore", score, X.items.length))}</div>` : ""}
-   <div class="row">${X.checked ? `<button class="btn wide ghost" data-act="x-reset">${esc(t("tryAgain"))}</button>${X.s < X.sets.length - 1 ? `<button class="btn wide" data-act="x-nextset">${esc(t("nextSet"))}</button>` : ""}` : `<button class="btn wide ghost" data-act="x-reset">${esc(t("reset"))}</button><button class="btn wide" data-act="x-check" ${placed === X.items.length ? "" : "disabled"}>${esc(t("check"))}</button>`}</div></div>`;
+   ${X.checked ? `<div class="fb ${!X.lastWrong.length ? "ok" : "no"}">${esc(t("sortScore", score, X.items.length))}</div>` : ""}
+   <div class="row">${X.checked ? `${X.lastWrong.length ? `<button class="btn wide ghost" data-act="x-addset" ${X.addedSet ? "disabled" : ""}>${esc(X.addedSet ? t("added") : t("addRev"))}</button>` : ""}<button class="btn wide" data-primary data-act="${last ? "x-fin" : "x-nextset"}">${esc(last ? t("seeResult") : t("nextSet"))}</button>` : `<button class="btn wide ghost" data-act="x-reset">${esc(t("reset"))}</button><button class="btn wide" data-act="x-check" ${placed === X.items.length ? "" : "disabled"}>${esc(t("check"))}</button>`}</div></div>`
+        );
+      }
+      function vErr() {
+        const c = X.q[X.i],
+          e = c.err,
+          fb = X.fb,
+          s2 = X.step === 2;
+        const parts = e.p
+          .map((p, i) => {
+            let cl = "";
+            if (fb) cl = i === e.i ? "bad" : "";
+            else if (s2) cl = i === e.i ? "sel" : "";
+            else if (X.badTap === i) cl = "bad";
+            else if (X.hl && i === e.i) cl = "sel";
+            return `<button class="pc ${cl}" style="font-size:16px" data-act="x-part" data-v="${i}" ${s2 || fb ? "disabled" : ""}>${esc(p)}</button>`;
+          })
+          .join("");
+        let body;
+        if (!s2 && !fb) {
+          body = `<p class="muted">${esc(t("errStep1"))}</p><div class="pool">${parts}</div>${X.badTap !== null ? `<div class="fb no">${esc(X.hl ? t("errHl") : t("errNot"))}</div>` : ""}`;
+        } else {
+          const good = fb === "ok";
+          body = `<p class="muted">${esc(t("errStep2"))}</p><div class="pool">${parts}</div>
+     <input type="text" id="xin" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" aria-label="${esc(t("yourAnswer"))}" value="${esc(X.val || "")}" ${fb ? "disabled" : ""}>
+     ${fb ? `<div class="fb ${good ? "ok" : "no"}">${esc(good ? (X.miss >= 2 ? t("errHint") : t("correct")) : t("errAnswer") + e.fix)}</div><p><b>${esc(errSentence(c))}</b></p><p class="muted">${esc(e.why)}</p><div class="row"><button class="btn ghost" data-act="x-errsay">${ICON}${esc(t("listen"))}</button></div>` : ""}`;
+        }
+        return (
+          qhead() +
+          `<div class="panel">${body}<div class="row">${fb ? `<button class="btn wide" data-primary data-act="x-next">${esc(t("next"))}</button>` : s2 ? `<button class="btn wide" data-primary data-act="x-check">${esc(t("check"))}</button>` : ""}</div></div>`
+        );
+      }
+      function vSit() {
+        const q = X.q[X.i],
+          done = X.pick !== null;
+        return (
+          qhead() +
+          `<div class="panel"><p class="muted">${esc(t("sitQ"))}</p><p class="qtext" style="font-size:clamp(18px,5vw,22px)">${esc(q.c.sit)}</p>
+   <div class="row"><button class="btn ghost" data-act="x-sitsay">${ICON}${esc(t("listen"))}</button></div>
+   <div class="opts">${q.opts.map((o, i) => `<button class="opt ${done ? (o === q.right ? "good" : i === X.pick ? "bad" : "") : ""}" data-act="x-opt" data-v="${i}" ${done ? "disabled" : ""}>${esc(o)}</button>`).join("")}</div>
+   ${done ? `<button class="btn" data-primary data-act="x-next">${esc(t("next"))}</button>` : ""}</div>`
+        );
       }
       function xInput() {
         const el = $("#xin");
@@ -3928,12 +6399,24 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
           case "x-back":
             X = null;
             break;
+          case "x-go":
+            X.go = true;
+            break;
+          case "x-fin":
+            finishNow();
+            break;
           case "x-again":
             startEx(X.type);
             return;
-          case "x-add":
-            addReview(X.wrong);
+          case "x-add": {
+            const l = addList();
+            addReview(l);
             X.added = true;
+            break;
+          }
+          case "x-addset":
+            addReview(X.lastWrong);
+            X.addedSet = true;
             break;
           case "x-m": {
             const side = el.dataset.side,
@@ -3945,9 +6428,13 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             const l = side === "l" ? k : X.pend.k,
               r = side === "r" ? k : X.pend.k;
             X.pend = null;
-            if (l === r) X.done.push(l);
-            else {
+            if (l === r) {
+              X.done.push(l);
+              X.doneAll.push(l);
+              exMark("match", l, !X.wrong.includes(l));
+            } else {
               X.wrong.push(l);
+              exMark("match", l, false);
               X.flash = { l, r };
               setTimeout(() => {
                 if (X) {
@@ -3958,29 +6445,76 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             }
             break;
           }
+          case "x-nextb":
+            X.b++;
+            if (X.b < X.boards.length) initBoard();
+            break;
           case "x-hint":
             X.val = xInput();
             X.hint = true;
             break;
+          case "x-part": {
+            const c = X.q[X.i],
+              i = +el.dataset.v;
+            if (X.step !== 1) return;
+            if (i === c.err.i) {
+              X.step = 2;
+              X.badTap = null;
+            } else {
+              X.miss++;
+              X.badTap = i;
+              if (X.miss >= 2) X.hl = true;
+            }
+            break;
+          }
+          case "x-errsay":
+            speak(errSentence(X.q[X.i]));
+            return;
+          case "x-sitsay":
+            speak(X.q[X.i].c.sit);
+            return;
           case "x-check": {
             if (X.type === "fork") {
-              const f = X.q[X.i],
-                q = f.f,
-                sel = X.sel.map((i) => f.opts[i]);
+              const q = X.q[X.i],
+                f = q.f,
+                sel = X.sel.map((i) => q.opts[i]);
               X.fok =
-                sel.length === q.ok.length &&
-                sel.every((o) => q.ok.includes(o));
+                sel.length === f.ok.length &&
+                sel.every((o) => f.ok.includes(o));
               if (X.fok) X.sc++;
+              else X.wrongF.push(f);
+              exMark("fork", forkKey(f), X.fok);
               X.checked = true;
               break;
             }
             if (X.type === "sort") {
+              const s = X.sets[X.s];
+              X.lastWrong = X.items.filter(
+                (p) => !(s.cats[X.place[p]] && s.cats[X.place[p]].includes(p)),
+              );
+              X.sc += X.items.length - X.lastWrong.length;
+              X.tot += X.items.length;
+              X.wrong.push(...X.lastWrong);
+              X.addedSet = false;
+              exMark("sort", sortKey(s), !X.lastWrong.length);
               X.checked = true;
               break;
             }
             const c = X.q[X.i],
               v = norm(xInput());
             X.val = xInput();
+            if (!v) return;
+            if (X.type === "err") {
+              const e = c.err,
+                good = [e.fix, ...(e.alt || [])].map(norm).includes(v),
+                ok = good && X.miss < 2;
+              X.fb = good ? "ok" : "no";
+              if (ok) X.sc++;
+              else X.wrong.push(c.en);
+              exMark("err", c.en, ok);
+              speak(errSentence(c));
+              break;
+            }
             let good;
             if (X.type === "gap")
               good = [c.ans, ...(c.alt || [])].map(norm).includes(v);
@@ -3989,26 +6523,24 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
                 variants(c.en).includes(v) ||
                 (c.say && norm(c.say) === v) ||
                 (c.acc || []).map(norm).includes(v);
-            if (!v) return;
             X.fb = good ? "ok" : "no";
             if (good) X.sc++;
             else X.wrong.push(c.en);
+            exMark(X.type, c.en, good);
             break;
           }
           case "x-next":
             X.i++;
-            X.fb = null;
-            X.val = "";
-            X.hint = false;
-            X.pick = null;
-            X.sel = [];
-            X.checked = false;
+            resetTask();
             break;
           case "x-opt": {
             const q = X.q[X.i];
             X.pick = +el.dataset.v;
-            if (q.opts[X.pick] === q.right) X.sc++;
+            const ok = q.opts[X.pick] === q.right;
+            if (ok) X.sc++;
             else X.wrong.push(q.c.en);
+            exMark(X.type, q.c.en, ok);
+            if (X.type === "sit") speak(q.right);
             break;
           }
           case "x-tog": {
@@ -4041,11 +6573,17 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
           case "x-nextset":
             X.s++;
             initSort();
+            X.lastWrong = [];
             break;
         }
         render();
         const i = $("#xin");
-        if (i && !i.disabled && (a === "x-next" || a === "x-hint")) i.focus();
+        if (
+          i &&
+          !i.disabled &&
+          (a === "x-next" || a === "x-hint" || a === "x-part" || a === "x-go")
+        )
+          i.focus();
       }
 
       /* ============ settings ============ */
@@ -4084,6 +6622,7 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
                 v: 1,
                 prog: S.prog,
                 batches: S.batches,
+                ex: S.ex,
                 sel: S.set.sel,
               }),
             ),
@@ -4098,6 +6637,7 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
           throw new Error("bad");
         S.prog = o.prog;
         S.batches = o.batches || {};
+        S.ex = o.ex && typeof o.ex === "object" ? o.ex : {};
         if (Array.isArray(o.sel))
           S.set.sel = o.sel.filter((l) => LESSONS.includes(l));
         save();
@@ -4273,6 +6813,7 @@ SORTS: lesson, title, cats (group name -> phrases from CARDS)  */
             resetArmed = false;
             S.prog = {};
             S.batches = {};
+            S.ex = {};
             flipped = false;
             gapOpen = false;
             X = null;
